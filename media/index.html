@@ -181,101 +181,167 @@ html{scroll-padding-top:70px}
 .services{margin:0;padding-left:1.2rem}.services li{margin:0 0 .45rem}
 @media (max-width:820px){.mk-cols,.top{grid-template-columns:1fr}}
 .social{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+
+.mk-nav .links{display:flex;align-items:center;gap:1.2rem}
+.mk-nav .links a.cta{border:1.5px solid var(--gold);border-radius:999px;padding:.4rem 1.1rem;line-height:1.2;color:var(--gold);text-decoration:none;font-weight:700}
+.mk-hero{padding:3.2rem 0 2.6rem;border-top:0}
+.mk-hero .grid{display:grid;grid-template-columns:1.25fr .75fr;gap:2.4rem;align-items:center}
+.eyebrow{font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:.9rem}
+.mk-hero h1{font-size:clamp(2.2rem,5.6vw,3.6rem)}
+.mk-hero h1 em{color:var(--gold-pale)}
+.mk-hero .lead{font-size:1.1rem;max-width:36rem}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin:1.6rem 0}
+.strip div{border-left:2px solid var(--gold);padding:.2rem 0 .2rem .9rem}
+.strip b{display:block;font-family:"Playfair Display",Georgia,serif;font-weight:500;color:var(--gold);font-size:1.9rem;line-height:1.1}
+.strip span{font-size:.82rem;color:var(--muted)}
+.ctas{display:flex;gap:.8rem;flex-wrap:wrap}
+.mk-hero .photo img{border-radius:200px 200px 18px 18px;border:1px solid var(--line);width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 25%}
+.trust{padding:1.8rem 0;text-align:center}
+.trust p{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:1rem}
+.logos{display:flex;justify-content:center;align-items:center;gap:2.6rem;flex-wrap:wrap}
+.logos img{height:64px;width:auto;opacity:.92}
+.sec-label{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:.4rem}
+.hits{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.4rem}
+.hit{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:1.3rem 1.1rem}
+.hit .rank{font-size:.8rem;color:var(--muted)}
+.hit b{display:block;font-family:"Playfair Display",Georgia,serif;font-weight:500;color:var(--gold);font-size:2.1rem;line-height:1.1;margin:.3rem 0}
+.hit .t{font-weight:600}
+.hit .m{font-size:.85rem;color:var(--muted);margin-top:.4rem}
+.formats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.4rem}
+.fmt{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:1.3rem}
+.fmt h3{font-size:1.15rem;color:var(--gold-pale);margin-bottom:.4rem}
+.fmt p{font-size:.95rem;color:var(--muted);margin:0}
+.aud{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:1.4rem}
+.aud h3{font-size:1.1rem;color:var(--gold-pale)}
+.bar{margin:.55rem 0}
+.bar .row{display:flex;justify-content:space-between;font-size:.92rem}
+.bar .track{height:8px;background:var(--surface2);border-radius:99px;margin-top:.25rem;overflow:hidden}
+.bar .fill{height:100%;background:var(--gold);border-radius:99px}
+.note{font-size:.85rem;color:var(--muted);margin-top:1.2rem}
+.pods{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.4rem}
+.pod{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surface)}
+.pod img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.pod-body{padding:1rem}.pod-body b{display:block;font-family:"Playfair Display",Georgia,serif;font-weight:500;color:var(--gold-pale);font-size:1.15rem}.pod-body span{font-size:.85rem;color:var(--muted)}.pod-body p{margin:.5rem 0 0}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;margin-top:1.2rem}
+.book ol{margin:0;padding-left:1.2rem}.book li{margin-bottom:.6rem}
+.email{font-size:1.25rem;font-weight:700;color:var(--ink);margin:.4rem 0 1rem}
+.intro{font-style:italic}
+.about-short p{max-width:46rem}
+@media (max-width:900px){.mk-hero .grid,.book{grid-template-columns:1fr}.mk-hero .photo{max-width:380px}.strip{grid-template-columns:1fr 1fr}.hits{grid-template-columns:1fr 1fr}.formats,.aud,.pods{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<nav class="sitenav" aria-label="Main"><div class="wrap"><a class="brand" href="/media/">Marie Monroe</a><div class="links"><a href="#media-kit">Media kit</a><a href="#bookings">Bookings</a></div></div></nav>
+<nav class="sitenav mk-nav" aria-label="Main"><div class="wrap"><a class="brand" href="/media/">Marie Monroe</a><div class="links"><a href="#results">Results</a><a href="#work">Work with me</a><a href="#audience">Audience</a><a class="cta" href="#book">Book Marie</a></div></div></nav>
 
 <main>
-<section class="hero">
+<section class="mk-hero">
   <div class="wrap grid">
     <div>
-      <p class="kicker">Media kit</p>
-      <h1>Marie Monroe</h1>
-      <p class="lead">I'm Marie Monroe, an investigative researcher, content creator and author based in Stockton-on-Tees. I'm also known as Quantum Marie and Marie Annaliese. I make content on health research, quantum physics, consciousness and fact checking viral misinformation, and it reaches millions of views a month across Instagram, Facebook and YouTube.</p>
-      <p>I hold a Cert HE in aerospace engineering and have a background in neuroscience. I've paused my degree to save money, so that when I go back I won't have to work alongside it and can give my studies my full concentration.</p>
-      <p>I'm the author of <a href="/book/">The Invisible War on Your Body</a> and <a href="https://amzn.eu/d/0hIvKI76">Healing and Awakening</a>. I'm also the founder of <a href="https://www.mariemonroesclubhouse.com">Marie Monroe's Clubhouse</a> at Winpenny House in Stockton-on-Tees, where I do my readings in person.</p>
-      <div class="social">
-        <a class="btn" href="https://www.instagram.com/marie.monroe2.0" rel="me">Instagram</a>
-        <a class="btn" href="https://www.facebook.com/marie.monroe888" rel="me">Facebook</a>
-        <a class="btn" href="https://www.youtube.com/@quantummarie" rel="me">YouTube</a>
+      <p class="eyebrow">Investigative researcher · Author · Stockton-on-Tees, UK</p>
+      <h1>I'm Marie Monroe. I say what others won't, and <em>millions listen.</em></h1>
+      <p class="lead">Health research, quantum physics, consciousness and uncomfortable truths, told straight to camera for an audience that trusts me to tell it like it is.</p>
+      <div class="strip">
+        <div><b>2.5M+</b><span>Instagram views in 30 days</span></div>
+        <div><b>120K+</b><span>followers on Instagram and Facebook</span></div>
+        <div><b>+15%</b><span>Instagram growth in 30 days</span></div>
+        <div><b>1.4M</b><span>views on a single Reel</span></div>
       </div>
+      <div class="ctas"><a class="btn gold" href="#book">Work with me</a><a class="btn" href="#results">See the results</a></div>
     </div>
     <div class="photo"><img src="/marie-monroe.jpg" alt="Marie Monroe" width="1425" height="1440"></div>
   </div>
 </section>
-<section class="media" id="media-kit">
+
+<section class="trust">
   <div class="wrap">
-    <p class="kicker">At a glance</p>
-    <h2>Work with Marie</h2>
-    <p class="updated">Stats updated November 2026. Views, growth, audience and top content figures are from Instagram only and don't include Facebook.</p>
-
-    <div class="stats">
-      <div class="stat"><span class="num">2.5M+</span><span class="lbl">views in the last 30 days</span></div>
-      <div class="stat"><span class="num">120K+</span><span class="lbl">followers across Instagram and Facebook</span></div>
-      <div class="stat"><span class="num">+15%</span><span class="lbl">Instagram growth in 30 days (+6,700 followers)</span></div>
-      <div class="stat"><span class="num">1.4M</span><span class="lbl">views on a single Reel</span></div>
+    <p>Brands I've worked with</p>
+    <div class="logos">
+      <img src="/logos/healthy-harmonies.png" alt="Healthy Harmonies">
+      <img src="/logos/moose.png" alt="Moose Fightwear">
+      <img src="/logos/firecracker-farm.png" alt="Firecracker Farm (Firesalt)">
     </div>
+  </div>
+</section>
 
-    <div class="mk-cols">
-      <div class="panel">
-        <h3>Platforms</h3>
-        <ul class="rows">
-          <li><span>Instagram <a href="https://www.instagram.com/marie.monroe2.0">@marie.monroe2.0</a></span><b>59.7K</b></li>
-          <li><span>Facebook <a href="https://www.facebook.com/marie.monroe888">@marie.monroe888</a></span><b>61K</b></li>
-          <li><span>YouTube <a href="https://www.youtube.com/@quantummarie">@quantummarie</a></span><b>Growing</b></li>
-        </ul>
-      </div>
-      <div class="panel">
-        <h3>Audience</h3>
-        <ul class="rows">
-          <li><span>Men</span><b>67.5%</b></li>
-          <li><span>Aged 35 to 54</span><b>54%</b></li>
-          <li><span>United Kingdom</span><b>64%</b></li>
-          <li><span>United States</span><b>13%</b></li>
-        </ul>
-      </div>
+<section id="results">
+  <div class="wrap">
+    <p class="sec-label">Results</p>
+    <h2>Greatest hits</h2>
+    <div class="hits">
+      <div class="hit"><span class="rank">#1</span><b>1.4M</b><div class="t">Council tax campaign</div><div class="m">3.1K likes · 1.6K shares</div></div>
+      <div class="hit"><span class="rank">#2</span><b>998K</b><div class="t">Andy Burnham</div><div class="m">31K likes · 9.4K shares</div></div>
+      <div class="hit"><span class="rank">#3</span><b>873K</b><div class="t">My personal story</div><div class="m">55.1K likes · 9.9K shares</div></div>
+      <div class="hit"><span class="rank">This week</span><b>327K</b><div class="t">Views in one day</div><div class="m">34.7K likes · 15K shares</div></div>
     </div>
+  </div>
+</section>
 
-    <h3>Top performing content</h3>
-    <div class="top">
-      <div class="topcard"><span class="num">1.4M</span><span class="lbl">views on a council tax campaign Reel</span></div>
-      <div class="topcard"><span class="num">998K</span><span class="lbl">views and 31K likes on an Andy Burnham Reel</span></div>
-      <div class="topcard"><span class="num">873K</span><span class="lbl">views, 55.1K likes and 9.9K shares on my personal story</span></div>
-      <div class="topcard"><span class="num">327K</span><span class="lbl">views, 34.7K likes and 15K shares in one day</span></div>
+<section id="work">
+  <div class="wrap">
+    <p class="sec-label">Work with me</p>
+    <h2>Ways we can work together</h2>
+    <div class="formats">
+      <div class="fmt"><h3>Sponsored Reels and posts</h3><p>Your product in my content, in my voice, to an audience that acts on what I recommend.</p></div>
+      <div class="fmt"><h3>Stories</h3><p>Quick, direct mentions with a link straight to your product.</p></div>
+      <div class="fmt"><h3>UGC</h3><p>Video made for your own channels and ads, with usage rights agreed up front.</p></div>
+      <div class="fmt"><h3>Ambassadorships and affiliates</h3><p>Ongoing partnerships for brands I genuinely use and believe in.</p></div>
+      <div class="fmt"><h3>Podcasts, press and speaking</h3><p>Guest appearances, interviews and talks.</p></div>
+      <div class="fmt"><h3>Events at the Clubhouse</h3><p>Launches and activations at Marie Monroe's Clubhouse, my alcohol-free members' club.</p></div>
     </div>
+  </div>
+</section>
 
-    <h3>Brands I've worked with</h3>
-    <div class="brands">
-      <div class="brand"><img src="/logos/healthy-harmonies.png" alt="Healthy Harmonies"></div>
-      <div class="brand"><img src="/logos/moose.png" alt="Moose Fightwear"></div>
-      <div class="brand"><img src="/logos/firecracker-farm.png" alt="Firecracker Farm (Firesalt)"></div>
+<section id="audience">
+  <div class="wrap">
+    <p class="sec-label">Audience</p>
+    <h2>Who's watching</h2>
+    <div class="aud">
+      <div><h3>Gender</h3><div class="bar"><div class="row"><span>Men</span><b>67.5%</b></div><div class="track"><div class="fill" style="width:68%"></div></div></div><div class="bar"><div class="row"><span>Women</span><b>32.5%</b></div><div class="track"><div class="fill" style="width:32%"></div></div></div></div>
+      <div><h3>Age</h3><div class="bar"><div class="row"><span>25 to 34</span><b>12.3%</b></div><div class="track"><div class="fill" style="width:12%"></div></div></div><div class="bar"><div class="row"><span>35 to 44</span><b>28.2%</b></div><div class="track"><div class="fill" style="width:28%"></div></div></div><div class="bar"><div class="row"><span>45 to 54</span><b>26.1%</b></div><div class="track"><div class="fill" style="width:26%"></div></div></div><div class="bar"><div class="row"><span>55 to 64</span><b>20.6%</b></div><div class="track"><div class="fill" style="width:21%"></div></div></div><div class="bar"><div class="row"><span>65+</span><b>10.9%</b></div><div class="track"><div class="fill" style="width:11%"></div></div></div></div>
+      <div><h3>Top countries</h3><div class="bar"><div class="row"><span>United Kingdom</span><b>64.1%</b></div><div class="track"><div class="fill" style="width:64%"></div></div></div><div class="bar"><div class="row"><span>United States</span><b>13.4%</b></div><div class="track"><div class="fill" style="width:13%"></div></div></div><div class="bar"><div class="row"><span>Australia</span><b>2.7%</b></div><div class="track"><div class="fill" style="width:3%"></div></div></div></div>
     </div>
+    <p class="note">Stats updated November 2026. Views, growth, audience and top content figures are from Instagram only and don't include Facebook (61K followers).</p>
+  </div>
+</section>
 
-    <h3>Ways to work together</h3>
-    <ul class="services">
-      <li>Sponsored Reels, posts and Stories</li>
-      <li>UGC content for your own channels</li>
-      <li>Brand ambassadorships and affiliate partnerships</li>
-      <li>Podcast, press and speaking appearances</li>
-      <li>Events and product launches at Marie Monroe's Clubhouse</li>
-    </ul>
-
-    <h3>As featured on</h3>
+<section id="featured">
+  <div class="wrap">
+    <p class="sec-label">Press and podcasts</p>
+    <h2>As featured on</h2>
     <div class="pods">
       <div class="pod"><img src="/press/the-dozen.jpg" alt="Marie Monroe with Liam Tuffs on The Dozen" loading="lazy"><div class="pod-body"><b>The Dozen with Liam Tuffs</b><span>2026</span><p><a href="https://youtu.be/m0CGH4WUI20">Full episode</a> · <a href="https://www.facebook.com/watch/?v=1245188087816703">Trailer</a></p></div></div>
       <div class="pod"><img src="https://i.ytimg.com/vi/ubFWaWVQRUc/hqdefault.jpg" onerror="this.onerror=null;this.src='/press/dean-taylor.jpg'" alt="Marie Monroe on Dean Taylor's podcast" loading="lazy"><div class="pod-body"><b>Dean Taylor</b><span>2026</span><p><a href="https://youtu.be/ubFWaWVQRUc">Watch</a></p></div></div>
       <div class="pod"><img src="/press/people-like-us.jpg" alt="Marie Monroe on People Like Us" loading="lazy"><div class="pod-body"><b>People Like Us</b><span>2025, four episodes</span><p><a href="https://youtu.be/oQ06C2nelu4">Ep 120</a> · <a href="https://youtu.be/0hHGeabQDVw">Ep 104</a> · <a href="https://youtu.be/P_YwkNgs-d8">Ep 87</a> · <a href="https://youtu.be/2zlscdL52zQ">Ep 75</a></p></div></div>
     </div>
+  </div>
+</section>
 
-    <h3>Introduce me as</h3>
-    <p class="intro">Marie Monroe, an investigative researcher, author and content creator from Stockton-on-Tees, and founder of Marie Monroe's Clubhouse.</p>
-
-    <div class="booking" id="bookings">
-      <h3>Bookings</h3>
-      <p>For brand partnerships, podcasts and press: <strong>&#105;&#110;&#102;&#111;&#64;&#113;&#117;&#97;&#110;&#116;&#117;&#109;&#109;&#97;&#114;&#105;&#101;&#46;&#99;&#111;&#109;</strong></p>
-      <a class="btn" href="/marie-monroe.jpg" download>Download press photo</a>
+<section id="book">
+  <div class="wrap">
+    <p class="sec-label">Bookings</p>
+    <h2>Let's work together</h2>
+    <div class="book">
+      <div>
+        <p>For brand partnerships, podcasts and press, email:</p>
+        <p class="email">&#105;&#110;&#102;&#111;&#64;&#113;&#117;&#97;&#110;&#116;&#117;&#109;&#109;&#97;&#114;&#105;&#101;&#46;&#99;&#111;&#109;</p>
+        <p>Tell me about your brand, what you'd like to create and your timeline, and I'll come back to you with options.</p>
+        <a class="btn" href="/marie-monroe.jpg" download>Download press photo</a>
+      </div>
+      <div>
+        <h3>For podcast hosts</h3>
+        <p>Introduce me as:</p>
+        <p class="intro">Marie Monroe, an investigative researcher, author and content creator from Stockton-on-Tees, and founder of Marie Monroe's Clubhouse.</p>
+      </div>
     </div>
+  </div>
+</section>
+
+<section class="about-short">
+  <div class="wrap">
+    <p class="sec-label">About</p>
+    <h2>About Marie</h2>
+    <p>I'm an investigative researcher, content creator and author based in Stockton-on-Tees, also known as Quantum Marie and Marie Annaliese. I hold a Cert HE in aerospace engineering and have a background in neuroscience.</p>
+    <p>I'm the author of <a href="/book/">The Invisible War on Your Body</a> and <a href="https://amzn.eu/d/0hIvKI76">Healing and Awakening</a>, and the founder of <a href="https://www.mariemonroesclubhouse.com">Marie Monroe's Clubhouse</a>, an alcohol-free members' club at Winpenny House on Stockton High Street. <a href="/about/">Read more</a></p>
   </div>
 </section>
 </main>
