@@ -259,6 +259,11 @@ html{scroll-padding-top:70px}
 .brands{display:flex;flex-wrap:wrap;gap:1rem}
 .brand{border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:1rem 1.6rem;font-family:"Playfair Display",Georgia,serif;font-size:1.2rem;color:var(--gold-pale)}
 @media (max-width:1000px){.top{grid-template-columns:1fr 1fr}}
+.pods{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.pod{border:1px solid rgba(255,255,255,.15);border-radius:14px;overflow:hidden;background:var(--surface2,rgba(255,255,255,.04))}
+.pod img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.pod-body{padding:1rem}.pod-body b{display:block;font-family:"Playfair Display",Georgia,serif;font-weight:500;color:var(--gold-pale);font-size:1.15rem}.pod-body span{font-size:.85rem;opacity:.75}.pod-body p{margin:.5rem 0 0}
+@media (max-width:820px){.pods{grid-template-columns:1fr}}
 .services{margin:0;padding-left:1.2rem}.services li{margin:0 0 .45rem}
 @media (max-width:820px){.mk-cols,.top{grid-template-columns:1fr}}
 .social{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
@@ -343,11 +348,11 @@ html{scroll-padding-top:70px}
     </ul>
 
     <h3>As featured on</h3>
-    <ul class="featured">
-      <li>The Dozen with Liam Tuffs (2026): <a href="https://youtu.be/m0CGH4WUI20">full episode</a> · <a href="https://www.facebook.com/watch/?v=1245188087816703">trailer</a></li>
-      <li>Dean Taylor (2026): <a href="https://youtu.be/ubFWaWVQRUc">watch</a></li>
-      <li>People Like Us (2025): <a href="https://youtu.be/oQ06C2nelu4">episode 120</a> · <a href="https://youtu.be/0hHGeabQDVw">episode 104</a> · <a href="https://youtu.be/P_YwkNgs-d8">episode 87</a> · <a href="https://youtu.be/2zlscdL52zQ">episode 75</a></li>
-    </ul>
+    <div class="pods">
+      <div class="pod"><img src="/press/the-dozen.jpg" alt="Marie Monroe with Liam Tuffs on The Dozen" loading="lazy"><div class="pod-body"><b>The Dozen with Liam Tuffs</b><span>2026</span><p><a href="https://youtu.be/m0CGH4WUI20">Full episode</a> · <a href="https://www.facebook.com/watch/?v=1245188087816703">Trailer</a></p></div></div>
+      <div class="pod"><img src="https://i.ytimg.com/vi/ubFWaWVQRUc/hqdefault.jpg" onerror="this.onerror=null;this.src='/press/dean-taylor.jpg'" alt="Marie Monroe on Dean Taylor's podcast" loading="lazy"><div class="pod-body"><b>Dean Taylor</b><span>2026</span><p><a href="https://youtu.be/ubFWaWVQRUc">Watch</a></p></div></div>
+      <div class="pod"><img src="/press/people-like-us.jpg" alt="Marie Monroe on People Like Us" loading="lazy"><div class="pod-body"><b>People Like Us</b><span>2025, four episodes</span><p><a href="https://youtu.be/oQ06C2nelu4">Ep 120</a> · <a href="https://youtu.be/0hHGeabQDVw">Ep 104</a> · <a href="https://youtu.be/P_YwkNgs-d8">Ep 87</a> · <a href="https://youtu.be/2zlscdL52zQ">Ep 75</a></p></div></div>
+    </div>
 
     <h3>Introduce me as</h3>
     <p class="intro">Marie Monroe, an investigative researcher, author and content creator from Stockton-on-Tees, and founder of Marie Monroe's Clubhouse.</p>
