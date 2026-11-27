@@ -252,10 +252,13 @@ html{scroll-padding-top:70px}
 .mk-cols{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-top:.4rem}
 .panel h3{margin-top:1.8rem}
 .rows{list-style:none;margin:0;padding:0}.rows li{display:flex;justify-content:space-between;gap:1rem;padding:.6rem 0;border-bottom:1px solid rgba(255,255,255,.12)}.rows b{color:var(--gold);font-weight:700}
-.top{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.top{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
 .topcard{background:var(--surface2,rgba(255,255,255,.05));border-radius:14px;padding:1.1rem}
 .topcard .num{display:block;font-family:"Playfair Display",Georgia,serif;color:var(--gold);font-size:1.8rem}
 .topcard .lbl{display:block;font-size:.9rem;opacity:.85;margin-top:.3rem}
+.brands{display:flex;flex-wrap:wrap;gap:1rem}
+.brand{border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:1rem 1.6rem;font-family:"Playfair Display",Georgia,serif;font-size:1.2rem;color:var(--gold-pale)}
+@media (max-width:1000px){.top{grid-template-columns:1fr 1fr}}
 .services{margin:0;padding-left:1.2rem}.services li{margin:0 0 .45rem}
 @media (max-width:820px){.mk-cols,.top{grid-template-columns:1fr}}
 .social{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
@@ -319,7 +322,15 @@ html{scroll-padding-top:70px}
     <div class="top">
       <div class="topcard"><span class="num">1.4M</span><span class="lbl">views on a council tax campaign Reel</span></div>
       <div class="topcard"><span class="num">998K</span><span class="lbl">views and 31K likes on an Andy Burnham Reel</span></div>
+      <div class="topcard"><span class="num">873K</span><span class="lbl">views, 55.1K likes and 9.9K shares on my personal story</span></div>
       <div class="topcard"><span class="num">327K</span><span class="lbl">views, 34.7K likes and 15K shares in one day</span></div>
+    </div>
+
+    <h3>Brands I've worked with</h3>
+    <div class="brands">
+      <div class="brand">Healthy Harmonies</div>
+      <div class="brand">Moose Fightwear</div>
+      <div class="brand">Firesalt</div>
     </div>
 
     <h3>Ways to work together</h3>
