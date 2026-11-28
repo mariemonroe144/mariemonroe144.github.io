@@ -14,84 +14,124 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "@id": "https://quantummarie.com/about#marie-monroe",
-  "name": "Marie Monroe",
-  "alternateName": ["Quantum Marie", "Marie Annaliese"],
-  "url": "https://quantummarie.com/about/",
-  "image": "https://quantummarie.com/marie-monroe.jpg",
-  "description": "Investigative researcher, content creator and author based in Stockton-on-Tees.",
-  "jobTitle": ["Investigative Researcher", "Content Creator", "Author"],
-  "homeLocation": {
-    "@type": "Place",
-    "name": "Stockton-on-Tees, England"
-  },
-  "sameAs": [
-    "https://www.instagram.com/marie.monroe2.0",
-    "https://www.facebook.com/marie.monroe888",
-    "https://www.youtube.com/@quantummarie",
-    "https://www.amazon.com/author/mariemonroeauthor",
-    "https://mariemonroesclubhouse.com"
-  ],
-  "subjectOf": [
+  "@graph": [
     {
-      "@type": "VideoObject",
-      "name": "The Dozen with Liam Tuffs: Marie Monroe",
-      "url": "https://youtu.be/m0CGH4WUI20",
-      "embedUrl": "https://www.youtube.com/embed/m0CGH4WUI20"
+      "@type": "Person",
+      "@id": "https://quantummarie.com/about#marie-monroe",
+      "name": "Marie Monroe",
+      "alternateName": [
+        "Quantum Marie",
+        "Marie Annaliese"
+      ],
+      "url": "https://quantummarie.com/about/",
+      "mainEntityOfPage": "https://quantummarie.com/about/",
+      "image": "https://quantummarie.com/marie-monroe.jpg",
+      "description": "Investigative researcher, content creator and author based in Stockton-on-Tees.",
+      "jobTitle": [
+        "Investigative Researcher",
+        "Content Creator",
+        "Author"
+      ],
+      "workLocation": {
+        "@type": "Place",
+        "name": "Stockton-on-Tees, England"
+      },
+      "sameAs": [
+        "https://www.instagram.com/marie.monroe2.0",
+        "https://www.facebook.com/marie.monroe888",
+        "https://www.youtube.com/@quantummarie",
+        "https://www.amazon.com/author/mariemonroeauthor"
+      ],
+      "brand": {
+        "@id": "https://quantummarie.com/#organization"
+      },
+      "subjectOf": [
+        {
+          "@type": "VideoObject",
+          "name": "The Dozen with Liam Tuffs: Marie Monroe",
+          "url": "https://youtu.be/m0CGH4WUI20",
+          "embedUrl": "https://www.youtube.com/embed/m0CGH4WUI20"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "The Dozen with Liam Tuffs: Marie Monroe (trailer)",
+          "url": "https://www.facebook.com/watch/?v=1245188087816703"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "The Woman Challenging Council Tax Across the UK | Marie Monroe",
+          "url": "https://youtu.be/ubFWaWVQRUc",
+          "embedUrl": "https://www.youtube.com/embed/ubFWaWVQRUc"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "The Things They Keep Quiet | Marie Monroe #EP120",
+          "url": "https://youtu.be/oQ06C2nelu4",
+          "embedUrl": "https://www.youtube.com/embed/oQ06C2nelu4"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Can a PSYCHIC really read minds? Quantum Marie #EP75",
+          "url": "https://youtu.be/2zlscdL52zQ",
+          "embedUrl": "https://www.youtube.com/embed/2zlscdL52zQ"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Psychic reads our cards! | Quantum Marie 2 #EP87",
+          "url": "https://youtu.be/P_YwkNgs-d8",
+          "embedUrl": "https://www.youtube.com/embed/P_YwkNgs-d8"
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Quantum Marie #EP104",
+          "url": "https://youtu.be/0hHGeabQDVw",
+          "embedUrl": "https://www.youtube.com/embed/0hHGeabQDVw"
+        }
+      ]
     },
     {
-      "@type": "VideoObject",
-      "name": "The Dozen with Liam Tuffs: Marie Monroe (trailer)",
-      "url": "https://www.facebook.com/watch/?v=1245188087816703"
+      "@type": "LocalBusiness",
+      "@id": "https://quantummarie.com/#organization",
+      "name": "Quantum Marie",
+      "url": "https://quantummarie.com/",
+      "description": "45 minute, face to face intuitive energy readings.",
+      "image": "https://quantummarie.com/cards.jpg",
+      "priceRange": "£60",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Winpenny House, 45 High Street",
+        "addressLocality": "Stockton-on-Tees",
+        "addressCountry": "GB"
+      },
+      "founder": {
+        "@id": "https://quantummarie.com/about#marie-monroe"
+      }
     },
     {
-      "@type": "VideoObject",
-      "name": "The Woman Challenging Council Tax Across the UK | Marie Monroe",
-      "url": "https://youtu.be/ubFWaWVQRUc",
-      "embedUrl": "https://www.youtube.com/embed/ubFWaWVQRUc"
+      "@type": "Organization",
+      "@id": "https://mariemonroesclubhouse.com/#organization",
+      "name": "Marie Monroe's Clubhouse",
+      "url": "https://mariemonroesclubhouse.com/",
+      "founder": {
+        "@id": "https://quantummarie.com/about#marie-monroe"
+      }
     },
-    {
-      "@type": "VideoObject",
-      "name": "The Things They Keep Quiet | Marie Monroe #EP120",
-      "url": "https://youtu.be/oQ06C2nelu4",
-      "embedUrl": "https://www.youtube.com/embed/oQ06C2nelu4"
-    },
-    {
-      "@type": "VideoObject",
-      "name": "Can a PSYCHIC really read minds? Quantum Marie #EP75",
-      "url": "https://youtu.be/2zlscdL52zQ",
-      "embedUrl": "https://www.youtube.com/embed/2zlscdL52zQ"
-    },
-    {
-      "@type": "VideoObject",
-      "name": "Psychic reads our cards! | Quantum Marie 2 #EP87",
-      "url": "https://youtu.be/P_YwkNgs-d8",
-      "embedUrl": "https://www.youtube.com/embed/P_YwkNgs-d8"
-    },
-    {
-      "@type": "VideoObject",
-      "name": "Quantum Marie #EP104",
-      "url": "https://youtu.be/0hHGeabQDVw",
-      "embedUrl": "https://www.youtube.com/embed/0hHGeabQDVw"
-    }
-  ],
-  "founder": {
-    "@type": "Organization",
-    "name": "Marie Monroe's Clubhouse",
-    "url": "https://mariemonroesclubhouse.com"
-  },
-  "workExample": [
     {
       "@type": "Book",
+      "@id": "https://quantummarie.com/book#invisible-war",
       "name": "The Invisible War on Your Body",
-      "author": { "@id": "https://quantummarie.com/about#marie-monroe" },
-      "url": "https://www.quantummarie.com/book"
+      "author": {
+        "@id": "https://quantummarie.com/about#marie-monroe"
+      },
+      "url": "https://quantummarie.com/book"
     },
     {
       "@type": "Book",
+      "@id": "https://quantummarie.com/book#healing-awakening",
       "name": "Healing and Awakening",
-      "author": { "@id": "https://quantummarie.com/about#marie-monroe" },
+      "author": {
+        "@id": "https://quantummarie.com/about#marie-monroe"
+      },
       "url": "https://amzn.eu/d/0hIvKI76"
     }
   ]

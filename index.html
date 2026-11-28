@@ -9,7 +9,35 @@
 <meta property="og:description" content="A 45 minute, face to face reading of the energy in your field. £60, at Marie Monroe’s Clubhouse, Stockton-on-Tees.">
 <meta property="og:image" content="https://quantummarie.com/cards.jpg">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"Quantum Marie","alternateName":"Marie Monroe","description":"45 minute, face to face intuitive energy readings.","url":"https://quantummarie.com","image":"https://quantummarie.com/cards.jpg","priceRange":"£60","address":{"@type":"PostalAddress","streetAddress":"Winpenny House, 45 High Street","addressLocality":"Stockton-on-Tees","addressCountry":"GB"}}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://quantummarie.com/#organization",
+      "name": "Quantum Marie",
+      "url": "https://quantummarie.com/",
+      "description": "45 minute, face to face intuitive energy readings.",
+      "image": "https://quantummarie.com/cards.jpg",
+      "priceRange": "£60",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Winpenny House, 45 High Street",
+        "addressLocality": "Stockton-on-Tees",
+        "addressCountry": "GB"
+      },
+      "founder": {
+        "@id": "https://quantummarie.com/about#marie-monroe"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://quantummarie.com/about#marie-monroe",
+      "name": "Marie Monroe",
+      "url": "https://quantummarie.com/about/"
+    }
+  ]
+}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
