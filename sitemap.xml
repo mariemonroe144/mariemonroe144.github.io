@@ -1,12 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://quantummarie.com/</loc></url>
-  <url><loc>https://quantummarie.com/about/</loc></url>
-  <url><loc>https://quantummarie.com/book/</loc></url>
-  <url><loc>https://quantummarie.com/tools/</loc></url>
-  <url><loc>https://quantummarie.com/mini-reading/</loc></url>
-  <url><loc>https://quantummarie.com/services/</loc></url>
-  <url><loc>https://quantummarie.com/media/</loc></url>
-  <url><loc>https://quantummarie.com/healing-and-awakening/</loc></url>
-  <url><loc>https://quantummarie.com/truth-club/</loc></url>
+  <url><loc>https://quantummarie.com/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://quantummarie.com/about/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://quantummarie.com/readings/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://quantummarie.com/mini-reading/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://quantummarie.com/services/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://quantummarie.com/book/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://quantummarie.com/healing-and-awakening/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://quantummarie.com/truth-club/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://quantummarie.com/saved-by-the-brain/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://quantummarie.com/free/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://quantummarie.com/tools/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://quantummarie.com/media/</loc><lastmod>2026-12-12</lastmod></url>
 </urlset>
