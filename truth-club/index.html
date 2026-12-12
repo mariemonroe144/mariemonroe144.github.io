@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Truth Club | Daily Health and Consciousness Research by Marie Monroe</title>
-<meta name="description" content="The Truth Club: Marie Monroe's private community. Everything she researches, posted daily. £7 a month, cancel anytime.">
+<meta name="description" content="The Truth Club: Marie Monroe's private community. Daily research with the sources, videos, guided meditations and Ask Marie. £7 a month, cancel anytime.">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -188,6 +188,21 @@ body{font-weight:400}
 .sitefoot .name{font-family:"Playfair Display",Georgia,serif;font-style:italic;color:var(--gold);font-size:1.4rem;margin-bottom:.4rem}
 .sitefoot nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1.2rem;margin-top:.8rem}
 .sitefoot a{color:var(--gold-pale)}
+
+.tc-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:36px}
+.tc-card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:26px 24px}
+.tc-card h3{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:21px;color:var(--gold);margin-bottom:8px}
+.tc-card p{font-size:15px;line-height:1.7;color:var(--mid)}
+.peek{position:relative;background:var(--card);border:1px solid var(--border);border-radius:22px;padding:28px 26px 30px;margin-top:32px;overflow:hidden}
+.peek-tag{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.peek h3{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:24px;line-height:1.3;color:var(--ink);margin:10px 0 14px}
+.peek p{font-size:15px;line-height:1.75;color:var(--mid);margin-bottom:12px}
+.peek-fade{position:absolute;left:0;right:0;bottom:0;height:150px;background:linear-gradient(to bottom,rgba(37,18,61,0),var(--card) 60%)}
+.peek-btn{position:relative;z-index:1;display:inline-block;margin-top:10px;background:linear-gradient(135deg,var(--gold),var(--gold-pale));color:#1B0D2E;font-weight:700;font-size:14px;padding:14px 26px;border-radius:50px;text-decoration:none}
+.peek-list-h{margin-top:34px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.peek-list{list-style:none;margin-top:12px;display:grid;gap:10px}
+.peek-list li{border-left:2px solid var(--gold);padding:4px 0 4px 14px;color:var(--ink);font-size:15px}
+@media(max-width:800px){.tc-grid{grid-template-columns:1fr}}
 </style>
 <link rel="canonical" href="https://quantummarie.com/truth-club/">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "The Truth Club", "url": "https://quantummarie.com/truth-club/", "author": {"@id": "https://quantummarie.com/about#marie-monroe", "@type": "Person", "name": "Marie Monroe"}, "isPartOf": {"@type": "WebSite", "name": "Quantum Marie", "url": "https://quantummarie.com/"}}</script>
@@ -201,10 +216,10 @@ body{font-weight:400}
 <section class="hero">
   <div class="hero-l">
     <span class="tag reveal">The Truth Club</span>
-    <h1 class="h1 reveal">Everything<br>I <em>research</em>,<br>in one place</h1>
+    <h1 class="h1 reveal">For people who<br><em>question</em><br>everything</h1>
     <p class="hero-sub reveal">
-      Instagram only shows you a fraction of what I dig up. The rest goes here.<br><br>
-      <strong>The Truth Club is my private community, where I post daily on everything I research.</strong>
+      You read the label. You question the headline. You want the full story, not the 60 second version.<br><br>
+      <strong>The Truth Club is where I share everything I research: daily deep dives, my videos and guided meditations, away from the algorithm.</strong>
     </p>
     <div class="cta-box reveal" id="buy">
       <div class="pr">
@@ -220,18 +235,56 @@ body{font-weight:400}
   </div>
 </section>
 
-<section class="pain-bg" id="inside">
+<section class="pain-bg">
   <div class="wrap">
-    <span class="eyebrow reveal">What you get</span>
-    <h2 class="sh reveal">The research, <em>daily</em></h2>
-    <p class="sh-sub reveal">No algorithm deciding what you see. Every post lands in the community.</p>
+    <span class="eyebrow reveal">Is this you?</span>
+    <h2 class="sh reveal">You're not <em>the only one</em> asking</h2>
     <div class="pain-grid">
-      <div class="pain-card reveal"><div class="dot"></div><p>Daily posts on everything I'm researching</p></div>
-      <div class="pain-card reveal"><div class="dot"></div><p>Health and what's really in your food and products</p></div>
-      <div class="pain-card reveal"><div class="dot"></div><p>Spirituality, neuroscience and quantum physics</p></div>
-      <div class="pain-card reveal"><div class="dot"></div><p>A community of people asking the same questions you are</p></div>
+      <div class="pain-card reveal"><div class="dot"></div><p>You stopped trusting the official version a long time ago</p></div>
+      <div class="pain-card reveal"><div class="dot"></div><p>You want the sources, not someone's opinion of them</p></div>
+      <div class="pain-card reveal"><div class="dot"></div><p>You're into health, spirituality and consciousness, and how it all connects</p></div>
+      <div class="pain-card reveal"><div class="dot"></div><p>Your feed keeps burying the things you actually want to see</p></div>
     </div>
     <div class="reframe reveal"><p>Uncomfortable truths, <strong>told straight.</strong></p></div>
+  </div>
+</section>
+
+<section id="inside">
+  <div class="wrap">
+    <span class="eyebrow reveal">What you get</span>
+    <h2 class="sh reveal">Inside <em>The Truth Club</em></h2>
+    <div class="tc-grid">
+      <div class="tc-card reveal"><h3>Daily research, with the sources</h3><p>A deep dive every day. The findings, the sources and what it means for you. Read it, question it, check it yourself.</p></div>
+      <div class="tc-card reveal"><h3>Videos and livestreams</h3><p>My video breakdowns and livestreams, paired with the research so you get the full picture.</p></div>
+      <div class="tc-card reveal"><h3>Guided meditations</h3><p>Meditations that put the research into practice, so it changes how you feel, not just what you know.</p></div>
+      <div class="tc-card reveal"><h3>Ask Marie</h3><p>Send me the question you want answered. The best ones become future posts.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="pain-bg">
+  <div class="wrap">
+    <span class="eyebrow reveal">A sneak peek</span>
+    <h2 class="sh reveal">This week <em>inside</em></h2>
+    <div class="peek reveal">
+      <span class="peek-tag">Daily Research · with meditation</span>
+      <h3>Heart Brain Coherence: Why Your Energy Enters the Room Before You Speak</h3>
+      <p>You have experienced it countless times. Someone walks into a room, says nothing at all, and the entire atmosphere shifts. Maybe their presence feels grounding, steady and magnetic, making everyone around them exhale without knowing why.</p>
+      <p>Most people dismiss that instant read as guesswork. In reality, your biology is broadcasting and receiving measurable signals every single second.</p>
+      <div class="peek-fade"></div>
+      <a href="https://shop.quantummarie.com/truth" class="peek-btn">Keep reading inside · £7 a month</a>
+    </div>
+    <p class="peek-list-h reveal">Also recently inside</p>
+    <ul class="peek-list reveal">
+      <li>The CIA's Gateway Process and the holographic universe</li>
+      <li>The pineal gland, fluoride and calcification</li>
+      <li>Telepathic communication and CE5</li>
+      <li>Psychedelics, God and consciousness</li>
+      <li>Shadow healing: what Jung discovered</li>
+      <li>Atlantis: the comet, the flood and the lost library</li>
+      <li>What happens to your muscle on a GLP-1 jab</li>
+      <li>Why "spiritually awake" people still loop in the same trauma</li>
+    </ul>
   </div>
 </section>
 
@@ -242,7 +295,7 @@ body{font-weight:400}
 
 <section class="final">
   <h2>Join<br><em>The Truth Club</em></h2>
-  <p class="fsub">Everything I research, posted daily.</p>
+  <p class="fsub">Daily research, videos and meditations. All in one place.</p>
   <a href="https://shop.quantummarie.com/truth" class="fbtn">Join · £7 a month</a>
   <span class="fnote">Cancel anytime · Instant access</span>
 </section>
