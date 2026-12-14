@@ -177,6 +177,28 @@ html{scroll-padding-top:70px}
 .spons{margin-top:3rem;padding-top:2rem;border-top:1px solid var(--line);text-align:center}
 .slogos{display:flex;gap:2.5rem;justify-content:center;align-items:center;flex-wrap:wrap;margin:1.2rem 0}
 .slogos img{height:110px;width:auto;object-fit:contain}
+
+.reach{background:var(--surface2);border-top:1px solid var(--gold);border-bottom:1px solid var(--gold)}
+.reach .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem 2rem;padding-top:1rem;padding-bottom:1rem;text-align:center;font-size:.95rem;color:var(--muted)}
+.reach b{color:var(--gold);font-weight:700}
+.bundle-card{position:relative;display:grid;grid-template-columns:.8fr 1.2fr;gap:2rem;align-items:center;margin-top:2rem;background:var(--surface2);border:2px solid var(--gold);border-radius:22px;padding:2rem;text-decoration:none;color:var(--ink)}
+.bundle-card img{border-radius:14px;aspect-ratio:1/1;object-fit:cover}
+.bundle-card .price{font-family:"Playfair Display",Georgia,serif;color:var(--gold);font-size:2.4rem;line-height:1;margin:.2rem 0 .8rem}
+.bundle-card p{color:var(--muted)}
+.bundle-card .badge{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--gold);color:var(--on-gold);font-weight:700;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;padding:.35rem 1rem;border-radius:999px;white-space:nowrap}
+@media (max-width:760px){.bundle-card{grid-template-columns:1fr;padding:2rem 1.3rem 1.5rem;gap:1.2rem}.bundle-card .btn{width:100%}}
+ul.ticks{list-style:none;padding:0;margin:1rem 0 0}
+ul.ticks li{padding:.35rem 0 .35rem 1.7rem;position:relative}
+ul.ticks li::before{content:"✦";position:absolute;left:0;color:var(--gold)}
+.flagship{background:linear-gradient(160deg,var(--green-soft),var(--bg) 70%)}
+.flag-box{display:grid;grid-template-columns:1.4fr .6fr;gap:2rem 3rem;align-items:center;border:1.5px solid var(--gold);border-radius:24px;padding:2.4rem 2rem;background:rgba(27,13,46,.55)}
+.flag-box .price{font-family:"Playfair Display",Georgia,serif;color:var(--gold);font-size:3rem;line-height:1;margin:0 0 .3rem}
+.flag-cta .btn{width:100%}
+@media (max-width:760px){.flag-box{grid-template-columns:1fr;padding:2rem 1.3rem}}
+.reachbox{margin-top:3rem}
+.shared{margin:1.2rem 0 0;color:var(--ink)}
+.shared b{color:var(--gold-pale)}
+.spons .btn{margin-top:1.4rem}
 </style>
 </head>
 <body>
@@ -188,22 +210,39 @@ html{scroll-padding-top:70px}
       <img class="logo" src="/logo.png" alt="Quantum Marie" width="88" height="88" style="width:88px;margin-bottom:1.1rem">
       <h1>Quantum Marie</h1>
       <p class="kicker" style="margin-top:-.2rem">Also known as Marie Monroe</p>
-      <p class="lead">In person readings at my Clubhouse in Stockton-on-Tees, plus my books, research community and course.</p>
-      <p class="muted">Health, what’s really in your food and products, spirituality, consciousness and mindset.</p>
-      <div class="ctas"><a class="btn gold" href="#readings">Book a reading</a><a class="btn" href="#books">See the books</a></div>
+      <p class="lead">Investigative health research for people who question everything.</p>
+      <p class="muted">What’s really in your food and household products, and how your brain, body and consciousness actually work. Neuroscience, mindset and the truth they leave out.</p>
+      <div class="ctas"><a class="btn gold" href="#books">Explore the books</a><a class="btn" href="/truth-club/">Join The Truth Club</a></div>
     </div>
     <div class="photo"><img src="/marie-monroe.jpg" alt="Quantum Marie" width="1425" height="1440"></div>
   </div>
 </header>
 
+<div class="reach" aria-label="Reach">
+  <div class="wrap">
+    <span><b>130K+</b> community</span>
+    <span><b>Millions</b> of views every month</span>
+    <span>Featured on <b>The Dozen with Liam Tuffs</b>, <b>Dean Taylor</b> and <b>People Like Us</b></span>
+  </div>
+</div>
+
 <section id="books">
   <div class="wrap">
-    <p class="kicker">My books</p>
-    <h2>Read the research</h2>
-    <div class="cards">
-      <a class="card" href="/book/"><img src="/cover.png" alt="The Invisible War on Your Body book cover" loading="lazy"><h3>The Invisible War on Your Body</h3><div class="price">£17</div><p>The hidden chemicals in everyday products, and the swaps that protect you and your family. Instant download.</p><span class="go">Get the book</span></a>
-      <a class="card" href="/healing-and-awakening/"><img src="/healing-and-awakening-card.jpg" alt="Healing and Awakening book cover" loading="lazy"><h3>Healing and Awakening</h3><div class="price">£11</div><p>Discover the science and spirituality behind true healing and growth. Self love, self worth, belief, the brain and inner child healing.</p><span class="go">Get the book</span></a>
-      <a class="card" href="/healing-and-awakening/#buy"><img src="/both-books-card.jpg" alt="The Invisible War on Your Body and Healing and Awakening" loading="lazy"><h3>Both books</h3><div class="price">£24</div><p>The Invisible War on Your Body and Healing and Awakening together, for less.</p><span class="go">Get both books</span></a>
+    <p class="kicker">Start here</p>
+    <h2>The books</h2>
+    <a class="bundle-card" href="/healing-and-awakening/#buy">
+      <span class="badge">Best value · Save £4</span>
+      <img src="/both-books-card.jpg" alt="The Invisible War on Your Body and Healing and Awakening" loading="lazy">
+      <div>
+        <h3>Both books together</h3>
+        <div class="price">£24</div>
+        <p>Expose what’s attacking your body, then heal what it left behind. The Invisible War on Your Body and Healing and Awakening, instant download.</p>
+        <span class="btn gold">Get both books · £24</span>
+      </div>
+    </a>
+    <div class="cards two">
+      <a class="card" href="/book/"><img src="/cover.png" alt="The Invisible War on Your Body book cover" loading="lazy"><h3>The Invisible War on Your Body</h3><div class="price">£17</div><p>The cravings, the exhaustion, the anxiety. Find out what’s really in your food, your home and your environment, and the swaps that protect you. Instant download.</p><span class="go">Get the book</span></a>
+      <a class="card" href="/healing-and-awakening/"><img src="/healing-and-awakening-card.jpg" alt="Healing and Awakening book cover" loading="lazy"><h3>Healing and Awakening</h3><div class="price">£11</div><p>The science and spirituality behind true healing. Self love, self worth, the brain and inner child healing, so you can rewrite the story. Instant download.</p><span class="go">Get the book</span></a>
     </div>
   </div>
 </section>
@@ -211,54 +250,74 @@ html{scroll-padding-top:70px}
 <section id="truth-club" style="background:var(--surface)">
   <div class="wrap feature">
     <div>
-      <p class="kicker">The Truth Club</p>
-      <h2>Everything I research, in one place</h2>
-      <p>My private community, with new research posted daily, a space to ask me anything, and people who see what you see. Cancel anytime.</p>
+      <p class="kicker">The inner circle</p>
+      <h2>The Truth Club</h2>
+      <p>The daily extension of everything I research, away from the algorithm.</p>
+      <ul class="ticks">
+        <li>Daily research drops, with the sources</li>
+        <li>Videos, livestreams and guided meditations</li>
+        <li>Ask Marie: your questions answered</li>
+        <li>A private community of people who question everything</li>
+      </ul>
     </div>
-    <div class="center"><p class="price">£7 a month</p><a class="btn gold" href="/truth-club/">Join The Truth Club</a></div>
+    <div class="center"><p class="price">£7 a month</p><a class="btn gold" href="/truth-club/">Join The Truth Club</a><p class="small muted" style="margin:.7rem 0 0">Cancel anytime</p></div>
   </div>
 </section>
 
-<section id="course">
-  <div class="wrap feature">
-    <div>
-      <p class="kicker">Saved by the Brain</p>
-      <h2>My 21 day video course</h2>
-      <p>Everything I pieced together from my own awakening and healing. One payment, lifetime access.</p>
+<section id="course" class="flagship">
+  <div class="wrap">
+    <div class="flag-box">
+      <div>
+        <p class="kicker">The flagship course</p>
+        <h2>Saved by the Brain</h2>
+        <p class="lead">You’re not broken. Your brain’s just doing its job.</p>
+        <p>In 2010 I went through a spiritual awakening alone. Saved by the Brain is everything I pieced together to heal, turned into a 21 day video method to rewire your mind.</p>
+        <ul class="ticks">
+          <li>21 video modules over 21 days</li>
+          <li>Guided meditations and practical exercises</li>
+          <li>A private community on the same journey</li>
+          <li>Lifetime access, including every update</li>
+        </ul>
+      </div>
+      <div class="center flag-cta"><p class="price">£500</p><p class="small muted">One payment</p><a class="btn gold" href="/saved-by-the-brain/">Explore Saved by the Brain</a></div>
     </div>
-    <div class="center"><p class="price">£500</p><a class="btn gold" href="/saved-by-the-brain/">See the course</a></div>
   </div>
 </section>
 
 <section id="readings" style="background:var(--surface)">
   <div class="wrap">
-    <p class="kicker">Readings</p>
-    <h2>In person at my Clubhouse</h2>
-    <p class="muted">Face to face Quantum Marie readings at Winpenny House, Stockton-on-Tees.</p>
+    <p class="kicker">In person at the Clubhouse</p>
+    <h2>Face to face readings</h2>
+    <p class="muted">Tarot and energy readings with Quantum Marie at Marie Monroe’s Clubhouse, Winpenny House, Stockton-on-Tees.</p>
     <div class="cards two">
-      <a class="card" href="/readings/"><h3>Quantum Marie Classic Reading</h3><div class="price">£60</div><p>45 minutes, face to face, reading the energy in your field.</p><span class="go">See the Classic Reading</span></a>
-      <a class="card" href="/mini-reading/"><h3>Mini Reading</h3><div class="price">£20</div><p>20 minutes covering mind, body and spirit.</p><span class="go">See the Mini Reading</span></a>
+      <a class="card" href="/readings/"><h3>Quantum Marie Classic Reading</h3><div class="price">£60</div><p>45 minutes, face to face, reading the energy in your field.</p><span class="go">Book the Classic Reading</span></a>
+      <a class="card" href="/mini-reading/"><h3>Mini Reading</h3><div class="price">£20</div><p>20 minutes covering mind, body and spirit.</p><span class="go">Book the Mini Reading</span></a>
     </div>
   </div>
 </section>
 
 <section id="featured">
   <div class="wrap">
-    <p class="kicker">Press and podcasts</p>
+    <p class="kicker">Interviews and podcasts</p>
     <h2>As featured on</h2>
     <div class="pods">
-      <div class="pod"><img src="/press/the-dozen.jpg" alt="Marie Monroe with Liam Tuffs on The Dozen" loading="lazy"><div class="pod-body"><b>The Dozen with Liam Tuffs</b><span>2026</span><p><a href="https://youtu.be/m0CGH4WUI20">Full episode</a> · <a href="https://www.facebook.com/watch/?v=1245188087816703">Trailer</a></p></div></div>
-      <div class="pod"><img src="https://i.ytimg.com/vi/ubFWaWVQRUc/hqdefault.jpg" onerror="this.onerror=null;this.src='/press/dean-taylor.jpg'" alt="Marie Monroe on Dean Taylor's podcast" loading="lazy"><div class="pod-body"><b>Dean Taylor</b><span>2026</span><p><a href="https://youtu.be/ubFWaWVQRUc">Watch</a></p></div></div>
+      <div class="pod"><img src="/press/the-dozen.jpg" alt="Marie Monroe with Liam Tuffs on The Dozen" loading="lazy"><div class="pod-body"><b>The Dozen with Liam Tuffs</b><span>2026</span><p><a href="https://youtu.be/m0CGH4WUI20">Watch the full episode</a> · <a href="https://www.facebook.com/watch/?v=1245188087816703">Trailer</a></p></div></div>
+      <div class="pod"><img src="https://i.ytimg.com/vi/ubFWaWVQRUc/hqdefault.jpg" onerror="this.onerror=null;this.src='/press/dean-taylor.jpg'" alt="Marie Monroe on Dean Taylor's podcast" loading="lazy"><div class="pod-body"><b>Dean Taylor</b><span>2026</span><p><a href="https://youtu.be/ubFWaWVQRUc">Watch the episode</a></p></div></div>
       <div class="pod"><img src="/press/people-like-us.jpg" alt="Marie Monroe on People Like Us" loading="lazy"><div class="pod-body"><b>People Like Us</b><span>2025, four episodes</span><p><a href="https://youtu.be/oQ06C2nelu4">Ep 120</a> · <a href="https://youtu.be/0hHGeabQDVw">Ep 104</a> · <a href="https://youtu.be/P_YwkNgs-d8">Ep 87</a> · <a href="https://youtu.be/2zlscdL52zQ">Ep 75</a></p></div></div>
     </div>
-    <blockquote class="dw"><p>“Brilliant and very, very entertaining.”</p><cite><a href="https://www.facebook.com/share/v/1CVrkiYeKm/" target="_blank" rel="noopener">Dan Wootton</a>, reacting to one of my videos</cite></blockquote>
-    <div class="shared" style="margin-top:1.2rem"><p style="margin:0">My commentary clips have also been shared and discussed by Tommy Robinson and Alex Jones.</p></div>
+
+    <div class="reachbox">
+      <p class="kicker">Cultural reach and commentary</p>
+      <blockquote class="dw"><p>“Brilliant and very, very entertaining.”</p><cite><a href="https://www.facebook.com/share/v/1CVrkiYeKm/" target="_blank" rel="noopener">Dan Wootton</a>, reacting to one of my videos</cite></blockquote>
+      <p class="shared">My commentary clips have also been shared and discussed by <b>Tommy Robinson</b> and <b>Alex Jones</b>.</p>
+    </div>
+
     <div class="spons">
       <h3>Proudly sponsored by</h3>
       <div class="slogos"><img src="/logos/dad-loves-food.png" alt="Dad Loves Food" loading="lazy"></div>
       <h3 style="margin-top:2rem">Proud ambassador for</h3>
       <div class="slogos"><img src="/logos/neu-plus.png" alt="NEU+ Drinks" loading="lazy"><img src="/logos/pyour.png" alt="Pyour" loading="lazy"><img src="/logos/known-nutrition.png" alt="Known Nutrition" loading="lazy"></div>
-      <p class="small muted">Brands and hotels, see my <a href="/media/">media kit</a>.</p>
+      <a class="btn gold" href="/media/">Brands and press: view my media kit</a>
     </div>
   </div>
 </section>
