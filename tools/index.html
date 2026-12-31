@@ -1,48 +1,172 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tools from The Invisible War on Your Body | Marie Monroe</title>
 <meta name="description" content="Every optional tool mentioned in The Invisible War on Your Body by Marie Monroe, sorted by chapter.">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<meta property="og:title" content="Tools from the book">
+<meta property="og:description" content="Every optional tool mentioned in The Invisible War on Your Body, sorted by chapter.">
+<meta property="og:url" content="https://quantummarie.com/tools/">
+<meta property="og:image" content="https://quantummarie.com/share.jpg?v=2">
+<link rel="canonical" href="https://quantummarie.com/tools/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#2A1248">
+
+<link rel="preload" href="/fonts/limelight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--lilac-bg:#f2edfb;--lilac-deep:#7c5cb8;--pink-deep:#b84e78;--dark:#160f24;--mid:#3d2e52;--muted:#9080a8;--border:rgba(160,130,200,.18);}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'DM Sans',sans-serif;font-weight:300;color:var(--dark);line-height:1.7;background:#fff}
-nav{display:flex;justify-content:space-between;align-items:center;padding:20px 52px;border-bottom:1px solid var(--border)}
-.logo{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:700;color:var(--dark);text-decoration:none}
-.btn{background:linear-gradient(135deg,var(--lilac-deep),var(--pink-deep));color:#fff;padding:12px 28px;border-radius:50px;font-size:13px;font-weight:500;text-decoration:none}
-header{background:linear-gradient(145deg,var(--lilac-bg),#fff 70%);padding:72px 52px 48px;text-align:center}
-h1{font-family:'Cormorant Garamond',serif;font-size:clamp(38px,5vw,60px);line-height:1;margin-bottom:18px}
-header p{max-width:620px;margin:0 auto 10px;color:var(--mid);font-size:17px}
-.note{font-size:14px;color:var(--muted)}
-main{max-width:1040px;margin:0 auto;padding:24px 24px 80px}
-section{padding:40px 0 8px;scroll-margin-top:20px}
-.tag{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--lilac-deep);font-weight:600}
-h2{font-family:'Cormorant Garamond',serif;font-size:34px;margin-bottom:18px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
-.card{display:flex;flex-direction:column;gap:6px;border:1px solid var(--border);border-radius:16px;padding:22px;text-decoration:none;color:var(--dark);transition:all .2s}
-.card:hover{border-color:var(--lilac-deep);box-shadow:0 8px 24px rgba(124,92,184,.15)}
-.lbl{font-weight:600}
-.nm{color:var(--mid);font-size:15px;flex:1}
-.go{color:var(--lilac-deep);font-weight:500;font-size:14px;margin-top:8px}
-.safety{margin-top:48px;padding:22px;background:var(--lilac-bg);border-radius:16px;font-size:14px;color:var(--mid)}
-footer{text-align:center;padding:40px 24px;color:var(--muted);font-size:13px}
-@media(max-width:700px){nav,header{padding-left:20px;padding-right:20px}}
+@font-face{font-family:Limelight;src:url(/fonts/limelight.woff2) format('woff2');font-display:swap}
+:root{color-scheme:dark;--gold:#E5B94E;--deep:#2A1248;--royal:#4A2380;--cream:#FBF6EC;--lime:Limelight,Georgia,serif}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--deep);color:var(--cream);font:400 17px/1.6 Montserrat,"Helvetica Neue",Arial,sans-serif}
+h1,h2,h3,p,ul,blockquote{margin:0}
+img{display:block;max-width:100%}
+a{color:var(--gold)}a:hover{color:#F3D98E}
+a:focus-visible,button:focus-visible{outline:3px solid var(--cream);outline-offset:3px}
+h1,h2,h3,.price,.brand,blockquote{font-family:var(--lime);font-weight:400;color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:8px 32px;border-radius:28px;background:var(--gold);color:var(--deep);font-size:17px;font-weight:600;line-height:1.25;text-align:center;text-decoration:none}
+.btn:hover{background:#F3D98E;color:var(--deep)}
+.menu{width:48px;height:48px;padding:0;border:0;border-radius:24px;background:rgba(42,18,72,.6);display:flex;align-items:center;justify-content:center;cursor:pointer}
+dialog.nav{width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:24px;background:var(--deep);color:var(--gold);overflow:auto}
+dialog.nav nav{min-height:calc(100% - 48px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+dialog.nav a{min-height:44px;font:400 clamp(30px,5.6vh,48px)/1.25 var(--lime);text-decoration:none}
+dialog.nav .menu{margin-left:auto}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.top{position:relative;overflow:hidden}
+.top::before{content:"";position:absolute;left:50%;bottom:-1500px;width:3000px;height:3000px;margin-left:-1500px;background:repeating-conic-gradient(from 0deg,#371860 0deg 7.5deg,#2A1248 7.5deg 15deg)}
+.bar{position:relative;display:flex;align-items:center;justify-content:space-between;padding:16px 16px 0 24px}
+.brand{display:inline-flex;align-items:center;min-height:44px;font-size:22px;text-decoration:none}
+.links{display:none}
+.welcome{position:relative;display:flex;flex-direction:column;align-items:center;gap:24px;text-align:center;padding:72px 20px 84px}
+.welcome h1{font-size:clamp(42px,13.3vw,84px);line-height:1}
+.welcome h1 span{display:block}
+.welcome p{font-size:18px;max-width:620px}
+section{padding:72px 24px;scroll-margin-top:0}
+.wrap{max-width:1240px;margin:0 auto}
+.royal{background:var(--royal)}.night{background:#1F0C38}
+h2{font-size:clamp(40px,11.8vw,56px);line-height:1.05}
+h3{font-size:30px;line-height:1.12}
+.two{display:grid;grid-template-columns:minmax(0,1fr);gap:56px}
+.stack{display:flex;flex-direction:column;align-items:flex-start;gap:20px}
+.stack .grow{flex-grow:1}
+.price{font-size:44px;line-height:1}
+.price s{font-size:.5em;color:#D9C8F5}
+.small{font-size:15px}
+.cover{width:100%;height:330px;display:flex;align-items:center;justify-content:center;border-radius:28px;background:var(--royal);margin-bottom:8px}
+.cover img{height:84%;width:auto;border-radius:6px}
+.books{margin-top:40px}
+.both{margin-top:56px;padding:36px 26px;border-radius:28px;background:var(--gold);color:var(--deep);display:flex;flex-direction:column;align-items:flex-start;gap:28px}
+.both h3{color:var(--deep);margin-bottom:12px}.both p{font-weight:500;max-width:640px}
+.both .btn{background:var(--deep);color:var(--gold)}.both .btn:hover{background:var(--royal);color:var(--gold)}
+.ticks{list-style:none;padding:0;display:flex;flex-direction:column;gap:14px}
+.ticks li{display:flex;gap:14px;line-height:1.5}.ticks svg{flex:none;margin-top:5px}
+.lead{font-size:20px;font-weight:600;line-height:1.4}
+.box{padding:32px 24px;border:1.5px solid var(--gold);border-radius:28px;gap:28px}
+.pods{display:grid;grid-template-columns:minmax(0,1fr);gap:40px;margin-top:44px}
+.pods img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:20px;margin-bottom:18px}
+.pods h3{font-size:25px;line-height:1.2;margin-bottom:6px}
+.pods a{display:inline-flex;align-items:center;min-height:44px;margin-right:16px;font-weight:600}
+.mid{display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px;margin-top:56px}
+.mid p{max-width:640px}.mid a{font-weight:600}
+blockquote{font-size:36px;line-height:1.15;max-width:980px}
+.mid h3{font-size:28px;margin-top:8px}
+.logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:16px;margin-bottom:12px}
+.logos img{height:92px;width:auto}
+.club h2{font-size:36px;line-height:1.12}
+footer{padding:48px 24px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
+footer .brand{font-size:30px}
+footer a:not(.brand){display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.social{display:flex;flex-wrap:wrap;justify-content:center;gap:0 24px}
+@media(min-width:900px){
+body{font-size:18px}
+.bar{padding:28px 6% 0}.bar .menu{display:none}.brand{font-size:28px}
+.links{display:flex;gap:clamp(18px,2.4vw,34px)}
+.links a{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:600;text-decoration:none}
+.welcome{padding:110px 6% 130px}.welcome h1{font-size:clamp(80px,9vw,138px)}.welcome p{font-size:22px}
+.wide{display:block}
+section{padding:120px 6%}
+h2{font-size:clamp(56px,6vw,92px)}h3{font-size:40px}
+.two{grid-template-columns:repeat(2,minmax(0,1fr));gap:72px}
+.mid2{align-items:center}
+.price{font-size:56px}.cover{height:460px}.books{margin-top:64px}
+.both{flex-direction:row;align-items:center;justify-content:space-between;padding:52px 60px;margin-top:64px}.both .btn{flex:none}
+.lead{font-size:24px}.box{padding:48px}
+.pods{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:64px}
+blockquote{font-size:clamp(44px,4.6vw,68px)}.logos{gap:28px}.logos img{height:120px}
+.club h2{font-size:46px}
+}
+h1,h2,h3{text-wrap:balance}
+.links [aria-current]{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+.face{position:relative;overflow:hidden}.face .bar{position:relative;z-index:2}
+.face .shot{position:relative;height:108vw;margin-top:4px;overflow:hidden}.face .shot img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;-webkit-mask-image:linear-gradient(transparent,#000 14%,#000 58%,transparent 98%);mask-image:linear-gradient(transparent,#000 14%,#000 58%,transparent 98%)}
+.intro{position:relative;padding:0 24px 72px;margin-top:-84px;display:flex;flex-direction:column;align-items:flex-start;gap:20px}.intro h1{font-size:clamp(56px,17.5vw,130px);line-height:1}
+.soc{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.line{background:none;color:var(--gold);box-shadow:inset 0 0 0 1.5px var(--gold)}.line:hover{background:var(--royal);color:var(--gold)}
+.welcome .old{font-size:clamp(38px,11.6vw,84px);line-height:1.04}
+.story{max-width:760px;display:flex;flex-direction:column;gap:22px;font-size:18px}.story strong{font-weight:600;font-size:22px;line-height:1.4;display:block}
+.join{display:flex;flex-direction:column;align-items:center;gap:16px}.join .price{font-size:64px}
+.asks{list-style:none;padding:0;margin-top:44px;display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.asks li{font-size:20px;font-weight:500;line-height:1.45;display:flex;gap:16px}.asks svg{flex:none;margin-top:6px}
+.told{font-family:var(--lime);font-size:clamp(32px,8.6vw,64px);line-height:1.12;margin-top:64px}
+.grid{gap:44px;margin-top:48px}.grid h3{margin-bottom:12px}
+.vrow{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid #E5B94E55}.vrow b{flex:none;font-weight:600}
+.tot{font-weight:600;font-size:20px}.now{margin-top:32px;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center}.now .price{font-size:84px}
+.bonus{margin-top:44px;display:grid;gap:0}.bonus>div{padding:22px 0;border-bottom:1px solid #E5B94E55}.bonus h3{font-size:26px;margin-bottom:8px}
+.gold{text-align:center}.gold p{font-family:var(--lime);font-size:clamp(28px,7.4vw,52px);line-height:1.2;max-width:1000px;margin:0 auto 32px}
+.revs{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;margin-top:44px}.rev{background:#2A1248 var(--pi);border-radius:28px;padding:32px 24px;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.rev .t{white-space:pre-line;max-height:12.8em;overflow:hidden;-webkit-mask-image:linear-gradient(#000 60%,transparent);mask-image:linear-gradient(#000 60%,transparent)}
+.rev.open .t{max-height:none;-webkit-mask-image:none;mask-image:none}.rev button{background:none;border:0;padding:0;min-height:44px;font:600 17px Montserrat,sans-serif;color:var(--gold);text-decoration:underline;cursor:pointer}
+.rev h3{font-size:24px}.stars{color:var(--gold);letter-spacing:4px;font-size:20px}
+.who{width:100%;border-radius:28px;aspect-ratio:1;object-fit:cover;object-position:50% 20%}
+@media(min-width:900px){
+.face{min-height:min(880px,100vh)}.face .shot{position:absolute;right:0;top:92px;width:52%;height:calc(100% - 92px);margin:0;-webkit-mask-image:linear-gradient(transparent,#000 5%,#000 88%,transparent);mask-image:linear-gradient(transparent,#000 5%,#000 88%,transparent)}.face .shot img{object-position:50% 10%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 40%);mask-image:linear-gradient(90deg,transparent,#000 40%)}
+.intro{margin:0;padding:70px 6% 90px;width:62%;gap:22px}.intro p{max-width:680px}.intro h1{font-size:clamp(76px,8.4vw,132px)}
+.welcome .old{font-size:clamp(66px,7vw,112px);max-width:1200px}.asks{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 72px}.asks li{font-size:24px}
+.grid{gap:64px 72px}.bonus{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:72px}.revs{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.rev{padding:44px}.story{font-size:20px}.story strong{font-size:27px}}
+.tl{display:grid;grid-template-columns:minmax(0,1fr);margin-top:28px}.tl a{display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-height:76px;padding:20px 0;border-bottom:1px solid #E5B94E55;text-decoration:none;color:var(--cream)}
+.tl h3{font-size:25px;margin-bottom:calc(8px - .14em)}.tl .go{flex:none;font-weight:600;color:var(--gold);text-decoration:underline}.tl a:hover .go{color:#F3D98E}
+.safe{max-width:860px;margin:0 auto;border:1.5px solid var(--gold);border-radius:28px;padding:30px 26px;font-weight:500}
+@media(min-width:900px){.tl{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:72px}.tl a{flex-direction:row;justify-content:space-between;align-items:center;gap:24px}.tl h3{font-size:29px}.safe{padding:44px}}
 </style>
+<link rel="stylesheet" href="/colours.css?v=2">
 </head>
 <body>
-<nav><a class="logo" href="/">Marie Monroe</a><a class="btn" href="https://shop.quantummarie.com/invisible-war">Get the book</a></nav>
-<header>
-<h1>Tools from the book</h1>
-<p>Every optional tool mentioned in The Invisible War on Your Body, sorted by chapter. You never need to buy anything to benefit from the book.</p>
-<p class="note">As an Amazon Associate I earn from qualifying purchases.</p>
+<header class="top">
+<div class="bar"><a class="brand" href="/">Marie Monroe</a>
+<nav class="links" aria-label="Main"><a href="/world/#books">Books</a><a href="/truth-club/">Truth Club</a><a href="/saved-by-the-brain/">Course</a><a href="/world/#press">Press</a><a href="https://www.mariemonroesclubhouse.com">Clubhouse</a><a href="/about/">About</a><a href="/media/">Work with me</a></nav>
+<button class="menu" type="button" id="navopen" aria-label="Open menu" aria-haspopup="dialog"><svg width="24" height="12" viewBox="0 0 24 12" fill="none" stroke="#E5B94E" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M1 1h22M1 11h22"/></svg></button></div>
+<div class="welcome"><h1>Tools from the book</h1><p>Every optional tool mentioned in The Invisible War on Your Body, sorted by chapter. You never need to buy anything to benefit from the book.</p><p class="small">As an Amazon Associate I earn from qualifying purchases.</p><a class="btn" href="/book/">Get the book</a></div>
 </header>
 <main>
-<section id="chapter-1"><p class="tag">Chapter 1</p><h2>The Invisible Hijackers</h2><div class="grid"><a class="card" href="https://amzn.to/4rUfB4r" target="_blank" rel="sponsored noopener"><span class="lbl">Best Herbal Parasite Cleanse</span><span class="nm">Health4All Wormwood, Black Walnut and Clove Digestive Detox Set</span><span class="go">View on Amazon</span></a><a class="card" href="https://amzn.to/4rkVMU9" target="_blank" rel="sponsored noopener"><span class="lbl">Alternative Parasite Cleanse</span><span class="nm">Roundway Wormwood, Black Walnut and Cloves Capsules</span><span class="go">View on Amazon</span></a><a class="card" href="https://amzn.to/4rqy351" target="_blank" rel="sponsored noopener"><span class="lbl">Biofilm and Mucus Support</span><span class="nm">N-Acetyl-L-Cysteine NAC 600mg</span><span class="go">View on Amazon</span></a><a class="card" href="https://amzn.to/46cv1ca" target="_blank" rel="sponsored noopener"><span class="lbl">Daily Gut Ecology Support</span><span class="nm">PH Prowise Bio Cultures Complex Probiotic with Prebiotics</span><span class="go">View on Amazon</span></a><a class="card" href="https://amzn.to/3OgPuGF" target="_blank" rel="sponsored noopener"><span class="lbl">Gentle Nutrient Support</span><span class="nm">Sevenhills Wholefoods Organic Chlorella and Spirulina Tablets</span><span class="go">View on Amazon</span></a></div></section><section id="chapter-2"><p class="tag">Chapter 2</p><h2>The Chemical Siege</h2><div class="grid"><a class="card" href="https://amzn.to/4kStm1u" target="_blank" rel="sponsored noopener"><span class="lbl">Indoor Air Purifier</span><span class="nm">High-Efficiency Air Purifier with True HEPA and Activated Carbon Filter</span><span class="go">View on Amazon</span></a><a class="card" href="https://amzn.to/3ZLrnSL" target="_blank" rel="sponsored noopener"><span class="lbl">Compact Air Purifier</span><span class="nm">Compact Air Purifier for Bedrooms and Small Spaces</span><span class="go">View on Amazon</span></a><a class="card" href="https://amzn.to/3OOQr94" target="_blank" rel="sponsored noopener"><span class="lbl">Glass Food Storage</span><span class="nm">Glass Food Storage Container Set BPA-Free</span><span class="go">View on Amazon</span></a><a class="card" href="https://amzn.to/4ru9Lai" target="_blank" rel="sponsored noopener"><span class="lbl">Non-Plastic Kitchen Utensils</span><span class="nm">Stainless Steel and Wooden Kitchen Utensils Set</span><span class="go">View on Amazon</span></a><a class="card" href="https://amzn.to/40oLSEZ" target="_blank" rel="sponsored noopener"><span class="lbl">Cleaner Candles</span><span class="nm">Beeswax Candles Natural Low VOC</span><span class="go">View on Amazon</span></a><a class="card" href="https://amzn.to/4b3tlDt" target="_blank" rel="sponsored noopener"><span class="lbl">Natural Aroma Diffuser</span><span class="nm">Essential Oil Diffuser Natural Scents Only</span><span class="go">View on Amazon</span></a></div></section><section id="chapter-3"><p class="tag">Chapter 3</p><h2>The Corporate Filter</h2><div class="grid"><a class="card" href="https://amzn.to/4rZyG5o" target="_blank" rel="sponsored noopener"><span class="lbl">Food Vacuum Sealer</span><span class="nm">Vacuum Sealer Machine for preserving fresh food</span><span class="go">View on Amazon</span></a><a class="card" href="https://amzn.to/3OCc1h3" target="_blank" rel="sponsored noopener"><span class="lbl">Food Dehydrator</span><span class="nm">Food Dehydrator for making healthy snacks and preserving produce</span><span class="go">View on Amazon</span></a><a class="card" href="https://amzn.to/4rXZNOf" target="_blank" rel="sponsored noopener"><span class="lbl">Grow Your Own</span><span class="nm">Indoor Vegetable Growing Kit for herbs and small vegetables</span><span class="go">View on Amazon</span></a></div></section><section id="chapter-4"><p class="tag">Chapter 4</p><h2>The Biological Blueprint</h2><div class="grid"><a class="card" href="https://amzn.to/3OmOpNr" target="_blank" rel="sponsored noopener"><span class="lbl">Blue Light Blocking Glasses</span><span class="nm">Protect your circadian rhythm and support sleep quality</span><span class="go">View on Amazon</span></a><a class="card" href="https://amzn.to/4kJtT5N" target="_blank" rel="sponsored noopener"><span class="lbl">Grounding Sheet</span><span class="nm">Support interstitial flow and nervous system balance</span><span class="go">View on Amazon</span></a><a class="card" href="https://amzn.to/4cCPdYv" target="_blank" rel="sponsored noopener"><span class="lbl">Red Light Therapy Lamp</span><span class="nm">Support cellular energy, recovery, and metabolic signalling</span><span class="go">View on Amazon</span></a><a class="card" href="https://amzn.to/4rWGFA5" target="_blank" rel="sponsored noopener"><span class="lbl">Methylation Multinutrient</span><span class="nm">Provide broad nutritional support for epigenetic pathways</span><span class="go">View on Amazon</span></a><a class="card" href="https://amzn.to/4tKkL4T" target="_blank" rel="sponsored noopener"><span class="lbl">Weighted Blanket</span><span class="nm">Activate parasympathetic response and deeper sleep</span><span class="go">View on Amazon</span></a></div></section>
-<p class="safety">If you are pregnant, breastfeeding, taking medication, or have any existing health concerns, consult a qualified healthcare professional before using these products.</p>
+<section id="chapter-1" class=night><div class="wrap"><p class="lead">Chapter 1</p><h2 style="margin-top:12px">The Invisible Hijackers</h2><div class="tl"><a href="https://amzn.to/4rUfB4r" target="_blank" rel="sponsored noopener"><div><h3>Best Herbal Parasite Cleanse</h3><p>Health4All Wormwood, Black Walnut and Clove Digestive Detox Set</p></div><span class="go">View on Amazon</span></a><a href="https://amzn.to/4rkVMU9" target="_blank" rel="sponsored noopener"><div><h3>Alternative Parasite Cleanse</h3><p>Roundway Wormwood, Black Walnut and Cloves Capsules</p></div><span class="go">View on Amazon</span></a><a href="https://amzn.to/4rqy351" target="_blank" rel="sponsored noopener"><div><h3>Biofilm and Mucus Support</h3><p>N-Acetyl-L-Cysteine NAC 600mg</p></div><span class="go">View on Amazon</span></a><a href="https://amzn.to/46cv1ca" target="_blank" rel="sponsored noopener"><div><h3>Daily Gut Ecology Support</h3><p>PH Prowise Bio Cultures Complex Probiotic with Prebiotics</p></div><span class="go">View on Amazon</span></a><a href="https://amzn.to/3OgPuGF" target="_blank" rel="sponsored noopener"><div><h3>Gentle Nutrient Support</h3><p>Sevenhills Wholefoods Organic Chlorella and Spirulina Tablets</p></div><span class="go">View on Amazon</span></a></div></div></section>
+<section id="chapter-2"><div class="wrap"><p class="lead">Chapter 2</p><h2 style="margin-top:12px">The Chemical Siege</h2><div class="tl"><a href="https://amzn.to/4kStm1u" target="_blank" rel="sponsored noopener"><div><h3>Indoor Air Purifier</h3><p>High-Efficiency Air Purifier with True HEPA and Activated Carbon Filter</p></div><span class="go">View on Amazon</span></a><a href="https://amzn.to/3ZLrnSL" target="_blank" rel="sponsored noopener"><div><h3>Compact Air Purifier</h3><p>Compact Air Purifier for Bedrooms and Small Spaces</p></div><span class="go">View on Amazon</span></a><a href="https://amzn.to/3OOQr94" target="_blank" rel="sponsored noopener"><div><h3>Glass Food Storage</h3><p>Glass Food Storage Container Set BPA-Free</p></div><span class="go">View on Amazon</span></a><a href="https://amzn.to/4ru9Lai" target="_blank" rel="sponsored noopener"><div><h3>Non-Plastic Kitchen Utensils</h3><p>Stainless Steel and Wooden Kitchen Utensils Set</p></div><span class="go">View on Amazon</span></a><a href="https://amzn.to/40oLSEZ" target="_blank" rel="sponsored noopener"><div><h3>Cleaner Candles</h3><p>Beeswax Candles Natural Low VOC</p></div><span class="go">View on Amazon</span></a><a href="https://amzn.to/4b3tlDt" target="_blank" rel="sponsored noopener"><div><h3>Natural Aroma Diffuser</h3><p>Essential Oil Diffuser Natural Scents Only</p></div><span class="go">View on Amazon</span></a></div></div></section>
+<section id="chapter-3" class=night><div class="wrap"><p class="lead">Chapter 3</p><h2 style="margin-top:12px">The Corporate Filter</h2><div class="tl"><a href="https://amzn.to/4rZyG5o" target="_blank" rel="sponsored noopener"><div><h3>Food Vacuum Sealer</h3><p>Vacuum Sealer Machine for preserving fresh food</p></div><span class="go">View on Amazon</span></a><a href="https://amzn.to/3OCc1h3" target="_blank" rel="sponsored noopener"><div><h3>Food Dehydrator</h3><p>Food Dehydrator for making healthy snacks and preserving produce</p></div><span class="go">View on Amazon</span></a><a href="https://amzn.to/4rXZNOf" target="_blank" rel="sponsored noopener"><div><h3>Grow Your Own</h3><p>Indoor Vegetable Growing Kit for herbs and small vegetables</p></div><span class="go">View on Amazon</span></a></div></div></section>
+<section id="chapter-4"><div class="wrap"><p class="lead">Chapter 4</p><h2 style="margin-top:12px">The Biological Blueprint</h2><div class="tl"><a href="https://amzn.to/3OmOpNr" target="_blank" rel="sponsored noopener"><div><h3>Blue Light Blocking Glasses</h3><p>Protect your circadian rhythm and support sleep quality</p></div><span class="go">View on Amazon</span></a><a href="https://amzn.to/4kJtT5N" target="_blank" rel="sponsored noopener"><div><h3>Grounding Sheet</h3><p>Support interstitial flow and nervous system balance</p></div><span class="go">View on Amazon</span></a><a href="https://amzn.to/4cCPdYv" target="_blank" rel="sponsored noopener"><div><h3>Red Light Therapy Lamp</h3><p>Support cellular energy, recovery, and metabolic signalling</p></div><span class="go">View on Amazon</span></a><a href="https://amzn.to/4rWGFA5" target="_blank" rel="sponsored noopener"><div><h3>Methylation Multinutrient</h3><p>Provide broad nutritional support for epigenetic pathways</p></div><span class="go">View on Amazon</span></a><a href="https://amzn.to/4tKkL4T" target="_blank" rel="sponsored noopener"><div><h3>Weighted Blanket</h3><p>Activate parasympathetic response and deeper sleep</p></div><span class="go">View on Amazon</span></a></div></div></section>
+<section class="royal"><p class="safe">If you are pregnant, breastfeeding, taking medication, or have any existing health concerns, consult a qualified healthcare professional before using these products.</p></section>
+<section class="night"><div class="wrap mid" style="margin-top:0"><h2>The Invisible War on Your Body</h2><a class="btn" href="/book/">Get the book</a></div></section>
 </main>
-<footer>Marie Monroe · <a href="https://shop.quantummarie.com/invisible-war" style="color:var(--lilac-deep)">The Invisible War on Your Body</a></footer>
+<footer><a class="brand" href="/">Marie Monroe</a><nav class="social" aria-label="Social media"><a href="https://www.instagram.com/marie.monroe2.0">Instagram</a><a href="https://www.facebook.com/marie.monroe888">Facebook</a><a href="https://www.youtube.com/@quantummarie">YouTube</a><a href="/about/">About Marie</a></nav></footer>
+<dialog class="nav" id="nav" aria-label="Menu">
+<button class="menu" type="button" id="navclose" aria-label="Close menu" autofocus><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#E5B94E" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M2 2l16 16M18 2L2 18"/></svg></button>
+<nav aria-label="Main">
+<a href="/world/#books">Books</a>
+<a href="/world/#truth-club">Truth Club</a>
+<a href="/world/#course">Course</a>
+<a href="/world/#press">Press</a>
+<a href="https://www.mariemonroesclubhouse.com">Clubhouse</a>
+<a href="/about/">About</a>
+<a href="/media/">Work with me</a>
+</nav>
+</dialog>
+<script>
+(function(){var d=document.getElementById('nav');
+document.getElementById('navopen').addEventListener('click',function(){d.showModal()});
+document.getElementById('navclose').addEventListener('click',function(){d.close()});
+d.addEventListener('click',function(e){if(e.target.closest('a'))d.close()});})();
+</script>
 </body>
 </html>
