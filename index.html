@@ -12,328 +12,79 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"Marie Monroe","url":"https://quantummarie.com/","author":{"@id":"https://quantummarie.com/about#marie-monroe"}}
 </script>
+<script>
+/* old homepage section links now live on /world/ */
+(function(){var m={'#books':'#books','#truth-club':'#truth-club','#course':'#course','#featured':'#press','#venue':'#clubhouse'}[location.hash];if(m)location.replace('/world/'+m)})();
+</script>
+<meta name="theme-color" content="#2A1248">
+<link rel="preload" href="/fonts/limelight.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  color-scheme:dark;
-  --bg:#22103A;--surface:#2A1248;--surface2:#311A50;--line:#4B2D6E;
-  --ink:#F4E9CF;--muted:#C5B3D6;--gold:#D6B25E;--gold-pale:#EBD9A8;--on-gold:#1B0D2E;
-  --green:#1F7A4B;--green-soft:#173F2C;--on-green:#FFFFFF;
-  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+@font-face{font-family:Limelight;src:url(/fonts/limelight.woff2) format('woff2');font-display:swap}
+:root{color-scheme:dark;--gold:#E5B94E;--deep:#2A1248;--royal:#4A2380;--cream:#FBF6EC;--lime:Limelight,Georgia,serif}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--deep);color:var(--cream);font:400 17px/1.6 Montserrat,"Helvetica Neue",Arial,sans-serif}
+h1,h2,h3,p,ul,blockquote{margin:0}
+img{display:block;max-width:100%}
+a{color:var(--gold)}a:hover{color:#F3D98E}
+a:focus-visible,button:focus-visible{outline:3px solid var(--cream);outline-offset:3px}
+h1,h2,h3,.price,.brand,blockquote{font-family:var(--lime);font-weight:400;color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:8px 32px;border-radius:28px;background:var(--gold);color:var(--deep);font-size:17px;font-weight:600;line-height:1.25;text-align:center;text-decoration:none}
+.btn:hover{background:#F3D98E;color:var(--deep)}
+.menu{width:48px;height:48px;padding:0;border:0;border-radius:24px;background:rgba(42,18,72,.6);display:flex;align-items:center;justify-content:center;cursor:pointer}
+dialog.nav{width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:24px;background:var(--deep);color:var(--gold);overflow:auto}
+dialog.nav nav{min-height:calc(100% - 48px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+dialog.nav a{min-height:44px;font:400 clamp(30px,5.6vh,48px)/1.25 var(--lime);text-decoration:none}
+dialog.nav .menu{margin-left:auto}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.hero{position:relative;height:100vh;height:100svh;min-height:620px;overflow:hidden;background:var(--deep)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 0}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(42,18,72,0) 36%,rgba(42,18,72,.3) 50%,rgba(42,18,72,.78) 64%,rgba(42,18,72,.95) 76%,#2A1248 86%)}
+.hero .menu{position:absolute;top:20px;right:16px;z-index:2}
+.words{position:absolute;z-index:1;left:20px;right:20px;bottom:44px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px;color:var(--gold)}
+.words h1{font-size:clamp(62px,20.5vw,104px);line-height:1}
+.words p{font-size:16px;font-weight:500;line-height:1.5}
+.words .btn{margin-top:8px}
+@media(min-width:900px){
+.hero>img{left:auto;right:0;width:66%}
+.hero::after{background:linear-gradient(180deg,rgba(42,18,72,0) 58%,rgba(42,18,72,.35) 78%,rgba(42,18,72,.85) 100%),linear-gradient(90deg,#2A1248 36%,rgba(42,18,72,.96) 43%,rgba(42,18,72,.8) 50%,rgba(42,18,72,.45) 57%,rgba(42,18,72,.12) 63%,rgba(42,18,72,0) 68%)}
+.hero .menu{top:32px;right:40px}
+.words{left:6%;right:auto;top:0;bottom:0;align-items:flex-start;justify-content:center;text-align:left;gap:28px}
+.words h1{font-size:clamp(76px,min(10.4vw,20vh),190px)}
+.words p{font-size:21px}
 }
-*,*::before,*::after{box-sizing:inherit}
-html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Montserrat,"Helvetica Neue",Arial,sans-serif;font-size:17px;line-height:1.6}
-img{max-width:100%;display:block}
-a{color:var(--gold)}
-a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:500;color:var(--gold);margin:0 0 .6rem;line-height:1.15}
-h1{font-size:clamp(2.3rem,7vw,4rem)}
-h2{font-size:clamp(1.8rem,4.6vw,2.6rem);font-style:italic}
-h3{font-size:1.3rem}
-p{margin:0 0 1rem}
-.wrap{max-width:1080px;margin:0 auto;padding:0 1.2rem}
-.narrow{max-width:720px}
-section{padding:4.5rem 0;border-top:1px solid var(--line)}
-.kicker{font-family:"Playfair Display",Georgia,serif;font-style:italic;color:var(--gold-pale);font-size:1.15rem;margin-bottom:.4rem}
-.muted{color:var(--muted)}
-.small{font-size:.92rem}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:.75rem 1.5rem;border-radius:12px;font-weight:700;text-decoration:none;border:1.5px solid var(--gold);color:var(--gold);background:none;text-align:center;letter-spacing:.02em}
-.btn:hover{background:var(--surface2)}
-.btn.gold{background:var(--gold);color:var(--on-gold)}
-.btn.gold:hover{background:var(--gold-pale);border-color:var(--gold-pale)}
-.center{text-align:center}
-
-/* distance banner */
-.closing{background:var(--green-soft);border-top:1px solid var(--green);border-bottom:1px solid var(--green)}
-.closing .wrap{display:flex;gap:.8rem 1.2rem;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-top:.9rem;padding-bottom:.9rem}
-.closing p{margin:0;max-width:620px;font-size:.95rem}
-.closing strong{color:var(--gold-pale)}
-.closing .btn{min-height:44px;padding:.5rem 1rem;font-size:.9rem}
-
-/* hero */
-.hero{padding:3rem 0 4.5rem;border-top:0}
-.hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center}
-.hero .logo{width:88px;height:auto;margin-bottom:1.1rem}
-.hero .lead{font-size:1.1rem}
-.facts{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0}
-.facts span{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:.4rem .9rem;font-weight:600;font-size:.95rem}
-.facts span b{color:var(--gold)}
-.where{color:var(--muted);font-size:.95rem;margin:1rem 0 0}
-.hero .photo img{border-radius:200px 200px 18px 18px;border:1px solid var(--line);width:100%;object-fit:cover;aspect-ratio:4/5}
-@media (max-width:820px){.hero .grid{grid-template-columns:1fr;gap:2rem}.hero .photo{max-width:420px}}
-
-/* steps */
-.steps{list-style:none;padding:0;margin:2rem 0;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
-.steps li{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:1.4rem 1.2rem;position:relative;counter-increment:s}
-.steps li::before{content:counter(s);font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:2.2rem;color:var(--gold);line-height:1;display:block;margin-bottom:.6rem}
-.steps .how{color:var(--muted);font-size:.9rem;margin:0}
-@media (max-width:900px){.steps{grid-template-columns:1fr 1fr}}
-@media (max-width:560px){.steps{grid-template-columns:1fr}}
-
-/* split */
-.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:3rem;align-items:center}
-.split img{border-radius:18px;border:1px solid var(--line)}
-@media (max-width:820px){.split{grid-template-columns:1fr;gap:2rem}}
-
-/* reviews */
-.reviews{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:1.6rem 0}
-.reviews a{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--surface)}
-.reviews img{width:100%;height:auto}
-@media (max-width:760px){.reviews{grid-template-columns:1fr 1fr}}
-
-/* takeaways */
-ul.takeaways{list-style:none;padding:0;margin:1.4rem 0 2rem}
-ul.takeaways li{padding:1rem 0;border-bottom:1px solid var(--line)}
-ul.takeaways strong{color:var(--gold)}
-
-/* science */
-.science details{border:1px solid var(--line);border-radius:16px;background:var(--surface);padding:1rem 1.2rem;margin-top:1.4rem}
-.science details > summary{cursor:pointer;font-weight:700;color:var(--gold);list-style:none}
-.science details > summary::-webkit-details-marker{display:none}
-.science details > summary::after{content:" +";}
-.science details[open] > summary::after{content:" −";}
-.science .inner{margin-top:1.4rem}
-.facts-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem 2rem;margin:1.6rem 0}
-.facts-grid h3{font-size:1.1rem;color:var(--gold-pale)}
-.principles{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin:1.6rem 0}
-.principles div{border-top:2px solid var(--gold);padding-top:1rem}
-.principles .tag{font-family:"Playfair Display",Georgia,serif;font-style:italic;color:var(--gold-pale);margin-bottom:.6rem}
-.pull{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:1.3rem;color:var(--gold-pale);line-height:1.4;margin:1.6rem 0}
-
-/* booking card */
-.bookcard{max-width:620px;margin:1.6rem auto 0;background:var(--surface2);border:1.5px solid var(--gold);border-radius:22px;padding:2rem 1.6rem;text-align:center}
-.bookcard .price{font-family:"Playfair Display",Georgia,serif;font-size:3.2rem;color:var(--gold);line-height:1;margin:.6rem 0 .4rem}
-.bookcard .meta{color:var(--muted);margin-bottom:1.4rem}
-.bookcard .btn{width:100%;max-width:360px}
-.bookcard .terms{margin:1rem 0 0;font-size:.9rem;color:var(--muted)}
-
-/* faq */
-details.q{border-bottom:1px solid var(--line);padding:1rem 0}
-details.q summary{cursor:pointer;font-family:"Playfair Display",Georgia,serif;font-size:1.2rem;color:var(--gold-pale);list-style:none}
-details.q summary::-webkit-details-marker{display:none}
-details.q summary::after{content:"+";float:right;color:var(--gold)}
-details.q[open] summary::after{content:"−"}
-details.q p{margin:.8rem 0 0}
-
-.hero .other{margin-top:1.6rem;padding-top:1.4rem}
-.other{margin-top:2.4rem;padding-top:1.6rem;border-top:1px solid var(--line)}
-.other p{margin:0 0 .8rem;color:var(--gold-pale);font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:1.2rem}
-footer{border-top:1px solid var(--line);padding:2.5rem 0 3rem;text-align:center;color:var(--muted);font-size:.92rem}
-footer .name{font-family:"Playfair Display",Georgia,serif;font-style:italic;color:var(--gold);font-size:1.4rem;margin-bottom:.4rem}
-footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1.2rem;margin-top:.8rem}
-
-/* sticky mobile bar */
-.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;gap:1rem;align-items:center;justify-content:space-between;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom,0px));background:var(--surface);border-top:1px solid var(--gold);transform:translateY(110%);transition:transform .25s}
-.sticky.show{transform:none}
-.sticky span{font-weight:600;color:var(--gold-pale);font-size:.95rem}
-.sticky .btn{min-height:48px}
-@media (min-width:821px){.sticky{display:none}}
-@media (prefers-reduced-motion:reduce){.sticky{transition:none}}
-@media (max-width:820px){footer{padding-bottom:6rem}}
-.clubhouse{background:var(--green-soft);border-top:1px solid var(--green);border-bottom:1px solid var(--green)}
-.girls{background:var(--surface);border-top:1px solid var(--gold);border-bottom:1px solid var(--gold)}
-.girls .actions{display:flex;gap:.8rem;flex-wrap:wrap}
-.sitenav{position:sticky;top:0;z-index:30;background:rgba(34,16,58,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
-.sitenav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:58px;flex-wrap:wrap}
-.sitenav .brand{font-family:"Playfair Display",Georgia,serif;font-style:italic;color:var(--gold);text-decoration:none;font-size:1.15rem;white-space:nowrap}
-.sitenav .links{display:flex;gap:1.3rem;overflow-x:auto;scrollbar-width:none}
-.sitenav .links::-webkit-scrollbar{display:none}
-.sitenav .links a{color:var(--ink);text-decoration:none;font-size:.9rem;font-weight:600;white-space:nowrap;padding:.3rem 0;border-bottom:2px solid transparent}
-.sitenav .links a:hover{color:var(--gold)}
-.sitenav .links a[aria-current="page"]{color:var(--gold);border-bottom-color:var(--gold)}
-@media (max-width:640px){.sitenav .wrap{padding-top:.5rem;padding-bottom:.4rem}.sitenav .links{width:100%;gap:1.1rem}}
-html{scroll-padding-top:70px}
-
-.pods{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
-.pod{border:1px solid rgba(255,255,255,.15);border-radius:14px;overflow:hidden;background:var(--surface2,rgba(255,255,255,.04))}
-.pod img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
-.pod-body{padding:1rem}.pod-body b{display:block;font-family:"Playfair Display",Georgia,serif;font-weight:500;color:var(--gold-pale);font-size:1.15rem}.pod-body span{font-size:.85rem;opacity:.75}.pod-body p{margin:.5rem 0 0}
-@media (max-width:820px){.pods{grid-template-columns:1fr}}
-
-.hub .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center}
-.hub .photo img{border-radius:200px 200px 18px 18px;border:1px solid var(--line);width:100%;height:auto;object-fit:cover;aspect-ratio:4/5}
-.hub .ctas{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
-@media (max-width:820px){.hub .grid{grid-template-columns:1fr;gap:2rem}.hub .photo{max-width:300px;margin:0 auto}}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:2rem}
-.card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:1.6rem;text-decoration:none;color:var(--ink)}
-.card:hover{border-color:var(--gold)}
-.card img{border-radius:12px;margin-bottom:1rem;aspect-ratio:1/1;object-fit:cover}
-.card .price{font-family:"Playfair Display",Georgia,serif;color:var(--gold);font-size:1.6rem;margin:.2rem 0 .6rem}
-.card p{color:var(--muted);font-size:.95rem}
-.card .go{margin-top:auto;color:var(--gold);font-weight:700}
-@media (max-width:860px){.cards{grid-template-columns:1fr}}
-.feature{display:grid;grid-template-columns:1fr auto;gap:1.5rem 2.5rem;align-items:center}
-.feature .price{font-family:"Playfair Display",Georgia,serif;color:var(--gold);font-size:2rem;margin:0}
-@media (max-width:700px){.feature{grid-template-columns:1fr}}
-.cards.two{grid-template-columns:1fr 1fr}
-@media (max-width:700px){.cards.two{grid-template-columns:1fr}}
-.dw{margin:2.4rem 0 0;padding:1.6rem 1.8rem;border-left:3px solid var(--gold);background:var(--surface);border-radius:0 16px 16px 0}
-.dw p{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:clamp(1.5rem,4vw,2.1rem);color:var(--gold-pale);line-height:1.3;margin:0 0 .6rem}
-.dw cite{font-style:normal;color:var(--muted);font-size:.95rem}
-.spons{margin-top:3rem;padding-top:2rem;border-top:1px solid var(--line);text-align:center}
-.slogos{display:flex;gap:2.5rem;justify-content:center;align-items:center;flex-wrap:wrap;margin:1.2rem 0}
-.slogos img{height:110px;width:auto;object-fit:contain}
-
-.reach{background:var(--surface2);border-top:1px solid var(--gold);border-bottom:1px solid var(--gold)}
-.reach .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem 2rem;padding-top:1rem;padding-bottom:1rem;text-align:center;font-size:.95rem;color:var(--muted)}
-.reach b{color:var(--gold);font-weight:700}
-.bundle-card{position:relative;display:grid;grid-template-columns:.8fr 1.2fr;gap:2rem;align-items:center;margin-top:2rem;background:var(--surface2);border:2px solid var(--gold);border-radius:22px;padding:2rem;text-decoration:none;color:var(--ink)}
-.bundle-card img{border-radius:14px;aspect-ratio:1/1;object-fit:cover}
-.bundle-card .price{font-family:"Playfair Display",Georgia,serif;color:var(--gold);font-size:2.4rem;line-height:1;margin:.2rem 0 .8rem}
-.bundle-card p{color:var(--muted)}
-.bundle-card .badge{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--gold);color:var(--on-gold);font-weight:700;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;padding:.35rem 1rem;border-radius:999px;white-space:nowrap}
-@media (max-width:760px){.bundle-card{grid-template-columns:1fr;padding:2rem 1.3rem 1.5rem;gap:1.2rem}.bundle-card .btn{width:100%}}
-ul.ticks{list-style:none;padding:0;margin:1rem 0 0}
-ul.ticks li{padding:.35rem 0 .35rem 1.7rem;position:relative}
-ul.ticks li::before{content:"✦";position:absolute;left:0;color:var(--gold)}
-.flagship{background:linear-gradient(160deg,var(--green-soft),var(--bg) 70%)}
-.flag-box{display:grid;grid-template-columns:1.4fr .6fr;gap:2rem 3rem;align-items:center;border:1.5px solid var(--gold);border-radius:24px;padding:2.4rem 2rem;background:rgba(34,16,58,.55)}
-.flag-box .price{font-family:"Playfair Display",Georgia,serif;color:var(--gold);font-size:3rem;line-height:1;margin:0 0 .3rem}
-.flag-cta .btn{width:100%}
-@media (max-width:760px){.flag-box{grid-template-columns:1fr;padding:2rem 1.3rem}}
-.reachbox{margin-top:3rem}
-.shared{margin:1.2rem 0 0;color:var(--ink)}
-.shared b{color:var(--gold-pale)}
-.spons .btn{margin-top:1.4rem}
-.hero h1{font-style:normal;font-size:clamp(2.2rem,6vw,3.6rem)}
-.proof{list-style:none;margin:1.6rem 0 0;padding:1rem 0 0;border-top:1px solid var(--gold);display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;font-size:.92rem;color:var(--muted)}
-.proof b{color:var(--gold);font-weight:700}
-.venue{background:linear-gradient(160deg,var(--green-soft),var(--bg) 75%);border-top:1px solid var(--green)}
-.venue .card{border-color:var(--gold)}
 </style>
 </head>
 <body>
-<nav class="sitenav" aria-label="Main"><div class="wrap"><a class="brand" href="/">Quantum Marie</a><div class="links"><a href="/#books">Books</a><a href="/truth-club/">Truth Club</a><a href="/saved-by-the-brain/">Course</a><a href="/about/">About</a><a href="/media/">Press</a><a href="https://www.mariemonroesclubhouse.com">Clubhouse</a></div></div></nav>
-
-<header class="hero hub">
-  <div class="wrap grid">
-    <div>
-      <img class="logo" src="/logo.png" alt="Quantum Marie" width="88" height="88" style="width:88px;margin-bottom:1.1rem">
-      <p class="kicker">Marie Monroe</p>
-      <h1>I say what others won’t, and millions listen.</h1>
-      <p class="lead">Author of The Invisible War on Your Body. Breaking the conditioning nobody wants to talk about through neuroscience, quantum physics and unapologetic research.</p>
-      <div class="ctas"><a class="btn gold" href="https://shop.quantummarie.com/invisible-war">Read The Invisible War on Your Body</a><a class="btn" href="/truth-club/">Join The Truth Club</a></div>
-      <ul class="proof" aria-label="Reach">
-        <li><b>Millions</b> of monthly views</li>
-        <li><b>130K+</b> followers</li>
-        <li>As heard on <b>The Dozen with Liam Tuffs</b>, <b>Dean Taylor</b> and <b>People Like Us</b></li>
-      </ul>
-    </div>
-    <div class="photo"><img src="/marie-monroe.jpg" alt="Marie Monroe" width="1425" height="1440"></div>
-  </div>
-</header>
-
-<section id="books">
-  <div class="wrap">
-    <p class="kicker">Start here</p>
-    <h2>The books</h2>
-    <a class="bundle-card" href="https://shop.quantummarie.com/65bc2bb3-cbe1600a-0b0c2c78">
-      <span class="badge">Best value · Save £4</span>
-      <img src="/both-books-card.jpg" alt="The Invisible War on Your Body and Healing and Awakening" loading="lazy">
-      <div>
-        <h3>Both books together</h3>
-        <div class="price">£24</div>
-        <p>Find out what’s been making you sick, then undo the damage it left behind. Both books, instant download.</p>
-        <span class="btn gold">Get both books · £24</span>
-      </div>
-    </a>
-    <div class="cards two">
-      <a class="card" href="https://shop.quantummarie.com/invisible-war"><img src="/cover.png" alt="The Invisible War on Your Body book cover" loading="lazy"><h3>The Invisible War on Your Body</h3><div class="price">£17</div><p>You’re tired, foggy and on edge, and nobody has told you why. This book exposes what’s hiding in your food, your home and your environment, and the simple swaps that take your health back. Instant download.</p><span class="go">Get the book · £17</span></a>
-      <a class="card" href="/healing-and-awakening/"><img src="/healing-and-awakening-card.jpg" alt="Healing and Awakening book cover" loading="lazy"><h3>Healing and Awakening</h3><div class="price">£11</div><p>What you never dealt with doesn’t go away. It lives in your body and your brain. The science and spirituality of real healing, from self worth to the inner child, so you can finally let it go. Instant download.</p><span class="go">Get the book · £11</span></a>
-    </div>
-  </div>
-</section>
-
-<section id="truth-club" style="background:var(--surface)">
-  <div class="wrap feature">
-    <div>
-      <p class="kicker">The inner circle</p>
-      <h2>The Truth Club</h2>
-      <p>What the news won’t cover, researched daily with the sources so you can check it yourself. No algorithm deciding what you see.</p>
-      <ul class="ticks">
-        <li>Daily research drops, with the sources</li>
-        <li>Videos, livestreams and guided meditations</li>
-        <li>Ask Marie: your questions answered</li>
-        <li>A private community of people who question everything</li>
-      </ul>
-    </div>
-    <div class="center"><p class="price">£7 a month</p><a class="btn gold" href="/truth-club/">Join The Truth Club</a><p class="small muted" style="margin:.7rem 0 0">Cancel anytime</p></div>
-  </div>
-</section>
-
-<section id="course" class="flagship">
-  <div class="wrap">
-    <div class="flag-box">
-      <div>
-        <p class="kicker">The flagship course</p>
-        <h2>Saved by the Brain</h2>
-        <p class="lead">Your brain is running old code. This is how you rewrite it.</p>
-        <p>Can’t switch off, the same habits on repeat. In 2010 I went from a normal person to someone having panic attacks, with no one to explain why. What began as a self love course grew into a 21 day blueprint for taking back control of your own mind.</p>
-        <ul class="ticks">
-          <li>21 video modules over 21 days</li>
-          <li>Guided meditations and practical exercises</li>
-          <li>A private community on the same journey</li>
-          <li>Lifetime access, including every update</li>
-        </ul>
-      </div>
-      <div class="center flag-cta"><p class="price"><s style="font-size:.5em;opacity:.55;margin-right:.3em">£500</s>£97</p><p class="small muted">£500 value, one payment</p><a class="btn gold" href="/saved-by-the-brain/">Explore Saved by the Brain</a></div>
-    </div>
-  </div>
-</section>
-
-<section id="featured">
-  <div class="wrap">
-    <p class="kicker">Interviews and podcasts</p>
-    <h2>As featured on</h2>
-    <div class="pods">
-      <div class="pod"><img src="/press/the-dozen.jpg" alt="Marie Monroe with Liam Tuffs on The Dozen" loading="lazy"><div class="pod-body"><b>The Dozen with Liam Tuffs</b><span>2026</span><p><a href="https://youtu.be/m0CGH4WUI20">Watch the full episode</a> · <a href="https://www.facebook.com/watch/?v=1245188087816703">Trailer</a></p></div></div>
-      <div class="pod"><img src="https://i.ytimg.com/vi/ubFWaWVQRUc/hqdefault.jpg" onerror="this.onerror=null;this.src='/press/dean-taylor.jpg'" alt="Marie Monroe on Dean Taylor's podcast" loading="lazy"><div class="pod-body"><b>Dean Taylor</b><span>2026</span><p><a href="https://youtu.be/ubFWaWVQRUc">Watch the episode</a></p></div></div>
-      <div class="pod"><img src="/press/people-like-us.jpg" alt="Marie Monroe on People Like Us" loading="lazy"><div class="pod-body"><b>People Like Us</b><span>2025, four episodes</span><p><a href="https://youtu.be/oQ06C2nelu4">Ep 120</a> · <a href="https://youtu.be/0hHGeabQDVw">Ep 104</a> · <a href="https://youtu.be/P_YwkNgs-d8">Ep 87</a> · <a href="https://youtu.be/2zlscdL52zQ">Ep 75</a></p></div></div>
-    </div>
-
-    <div class="reachbox">
-      <p class="kicker">Cultural reach and commentary</p>
-      <blockquote class="dw"><p>“Brilliant and very, very entertaining.”</p><cite><a href="https://www.facebook.com/share/v/1CVrkiYeKm/" target="_blank" rel="noopener">Dan Wootton</a>, reacting to one of my videos</cite></blockquote>
-      <p class="shared">My commentary clips have also been shared and discussed by <b>Tommy Robinson</b> and <b>Alex Jones</b>.</p>
-    </div>
-
-    <div class="spons">
-      <h3>Proudly sponsored by</h3>
-      <div class="slogos"><img src="/logos/dad-loves-food.png" alt="Dad Loves Food" loading="lazy"></div>
-      <h3 style="margin-top:2rem">Proud ambassador for</h3>
-      <div class="slogos"><img src="/logos/neu-plus.png" alt="NEU+ Drinks" loading="lazy"><img src="/logos/pyour.png" alt="Pyour" loading="lazy"><img src="/logos/known-nutrition.png" alt="Known Nutrition" loading="lazy"><img src="/logos/nutriburst.png" alt="Nutriburst" loading="lazy"><img src="/logos/the-sht.png" alt="THE SHT" loading="lazy"></div>
-      <a class="btn gold" href="/media/">Brands and press: view my media kit</a>
-    </div>
-  </div>
-</section>
-
-<section id="venue" class="venue">
-  <div class="wrap">
-    <p class="kicker">In person and in partnership</p>
-    <h2>Venue, Events &amp; Partnerships</h2>
-    <div class="cards two">
-      <a class="card" href="https://www.mariemonroesclubhouse.com"><h3>Marie Monroe’s Clubhouse</h3><p>My alcohol free wellness and entertainment clubhouse at Winpenny House. Face to face readings, Fame &amp; Fortune, events, membership and venue bookings all live on the Clubhouse website.</p><span class="go">Visit mariemonroesclubhouse.com</span></a>
-      <a class="card" href="/media/"><h3>Press, speaking and brand partnerships</h3><p>Interviews, podcast guest spots, speaking and sponsored content. My media kit has my audience, reach and the brands I already work with.</p><span class="go">View my media kit</span></a>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="name">Quantum Marie</div>
-  <p>Marie Monroe. Author, researcher and founder.</p>
-  <nav>
-    <a href="https://shop.quantummarie.com/invisible-war">The Invisible War on Your Body</a>
-    <a href="/healing-and-awakening/">Healing and Awakening</a>
-    <a href="/truth-club/">The Truth Club</a>
-    <a href="/saved-by-the-brain/">Saved by the Brain</a>
-    <a href="/about/">About Marie</a>
-    <a href="https://www.mariemonroesclubhouse.com">Marie Monroe’s Clubhouse</a>
-    <a href="/media/">Press and partnerships</a>
-  </nav>
-</footer>
+<main class="hero">
+<img src="/marie-monroe-hero.jpg" alt="Marie Monroe in a red satin dress, looking over her shoulder at the camera" width="1425" height="1440" fetchpriority="high">
+<button class="menu" type="button" id="navopen" aria-label="Open menu" aria-haspopup="dialog"><svg width="24" height="12" viewBox="0 0 24 12" fill="none" stroke="#E5B94E" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M1 1h22M1 11h22"/></svg></button>
+<div class="words">
+<h1>Marie<br>Monroe</h1>
+<p>Author. Researcher. Endlessly curious.</p>
+<a class="btn" href="/world/">Enter my world</a>
+</div>
+</main>
+<dialog class="nav" id="nav" aria-label="Menu">
+<button class="menu" type="button" id="navclose" aria-label="Close menu" autofocus><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#E5B94E" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M2 2l16 16M18 2L2 18"/></svg></button>
+<nav aria-label="Main">
+<a href="/world/#books">Books</a>
+<a href="/world/#truth-club">Truth Club</a>
+<a href="/world/#course">Course</a>
+<a href="/world/#press">Press</a>
+<a href="https://www.mariemonroesclubhouse.com">Clubhouse</a>
+<a href="/about/">About</a>
+<a href="/media/">Media kit</a>
+</nav>
+</dialog>
+<script>
+(function(){var d=document.getElementById('nav');
+document.getElementById('navopen').addEventListener('click',function(){d.showModal()});
+document.getElementById('navclose').addEventListener('click',function(){d.close()});
+d.addEventListener('click',function(e){if(e.target.closest('a'))d.close()});})();
+</script>
 </body>
 </html>

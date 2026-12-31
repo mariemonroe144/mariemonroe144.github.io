@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welcome to my world | Marie Monroe</title>
+<meta name="description" content="My books, my private community, my course and my interviews are all here.">
+<meta property="og:title" content="Welcome to my world | Marie Monroe">
+<meta property="og:description" content="My books, my private community, my course and my interviews are all here.">
+<meta property="og:image" content="https://quantummarie.com/marie-monroe.jpg">
+<link rel="canonical" href="https://quantummarie.com/world/">
+<meta name="theme-color" content="#2A1248">
+<link rel="preload" href="/fonts/limelight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:Limelight;src:url(/fonts/limelight.woff2) format('woff2');font-display:swap}
+:root{color-scheme:dark;--gold:#E5B94E;--deep:#2A1248;--royal:#4A2380;--cream:#FBF6EC;--lime:Limelight,Georgia,serif}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--deep);color:var(--cream);font:400 17px/1.6 Montserrat,"Helvetica Neue",Arial,sans-serif}
+h1,h2,h3,p,ul,blockquote{margin:0}
+img{display:block;max-width:100%}
+a{color:var(--gold)}a:hover{color:#F3D98E}
+a:focus-visible,button:focus-visible{outline:3px solid var(--cream);outline-offset:3px}
+h1,h2,h3,.price,.brand,blockquote{font-family:var(--lime);font-weight:400;color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:8px 32px;border-radius:28px;background:var(--gold);color:var(--deep);font-size:17px;font-weight:600;line-height:1.25;text-align:center;text-decoration:none}
+.btn:hover{background:#F3D98E;color:var(--deep)}
+.menu{width:48px;height:48px;padding:0;border:0;border-radius:24px;background:rgba(42,18,72,.6);display:flex;align-items:center;justify-content:center;cursor:pointer}
+dialog.nav{width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:24px;background:var(--deep);color:var(--gold);overflow:auto}
+dialog.nav nav{min-height:calc(100% - 48px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+dialog.nav a{min-height:44px;font:400 clamp(30px,5.6vh,48px)/1.25 var(--lime);text-decoration:none}
+dialog.nav .menu{margin-left:auto}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.top{position:relative;overflow:hidden}
+.top::before{content:"";position:absolute;left:50%;bottom:-1500px;width:3000px;height:3000px;margin-left:-1500px;background:repeating-conic-gradient(from 0deg,#371860 0deg 7.5deg,#2A1248 7.5deg 15deg)}
+.bar{position:relative;display:flex;align-items:center;justify-content:space-between;padding:16px 16px 0 24px}
+.brand{display:inline-flex;align-items:center;min-height:44px;font-size:22px;text-decoration:none}
+.links{display:none}
+.welcome{position:relative;display:flex;flex-direction:column;align-items:center;gap:24px;text-align:center;padding:72px 20px 84px}
+.welcome h1{font-size:clamp(42px,13.3vw,84px);line-height:1}
+.welcome h1 span{display:block}
+.welcome p{font-size:18px;max-width:620px}
+section{padding:72px 24px;scroll-margin-top:0}
+.wrap{max-width:1240px;margin:0 auto}
+.royal{background:var(--royal)}.night{background:#1F0C38}
+h2{font-size:clamp(40px,11.8vw,56px);line-height:1.05}
+h3{font-size:30px;line-height:1.12}
+.two{display:grid;grid-template-columns:minmax(0,1fr);gap:56px}
+.stack{display:flex;flex-direction:column;align-items:flex-start;gap:20px}
+.stack .grow{flex-grow:1}
+.price{font-size:44px;line-height:1}
+.price s{font-size:.5em;color:#D9C8F5}
+.small{font-size:15px}
+.cover{width:100%;height:330px;display:flex;align-items:center;justify-content:center;border-radius:28px;background:var(--royal);margin-bottom:8px}
+.cover img{height:84%;width:auto;border-radius:6px}
+.books{margin-top:40px}
+.both{margin-top:56px;padding:36px 26px;border-radius:28px;background:var(--gold);color:var(--deep);display:flex;flex-direction:column;align-items:flex-start;gap:28px}
+.both h3{color:var(--deep);margin-bottom:12px}.both p{font-weight:500;max-width:640px}
+.both .btn{background:var(--deep);color:var(--gold)}.both .btn:hover{background:var(--royal);color:var(--gold)}
+.ticks{list-style:none;padding:0;display:flex;flex-direction:column;gap:14px}
+.ticks li{display:flex;gap:14px;line-height:1.5}.ticks svg{flex:none;margin-top:5px}
+.lead{font-size:20px;font-weight:600;line-height:1.4}
+.box{padding:32px 24px;border:1.5px solid var(--gold);border-radius:28px;gap:28px}
+.pods{display:grid;grid-template-columns:minmax(0,1fr);gap:40px;margin-top:44px}
+.pods img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:20px;margin-bottom:18px}
+.pods h3{font-size:25px;line-height:1.2;margin-bottom:6px}
+.pods a{display:inline-flex;align-items:center;min-height:44px;margin-right:16px;font-weight:600}
+.mid{display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px;margin-top:56px}
+.mid p{max-width:640px}.mid a{font-weight:600}
+blockquote{font-size:36px;line-height:1.15;max-width:980px}
+.mid h3{font-size:28px;margin-top:8px}
+.logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:16px;margin-bottom:12px}
+.logos img{height:92px;width:auto}
+.club h2{font-size:36px;line-height:1.12}
+footer{padding:48px 24px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
+footer .brand{font-size:30px}
+footer a:not(.brand){display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+@media(min-width:900px){
+body{font-size:18px}
+.bar{padding:28px 6% 0}.bar .menu{display:none}.brand{font-size:28px}
+.links{display:flex;gap:clamp(18px,2.4vw,34px)}
+.links a{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:600;text-decoration:none}
+.welcome{padding:110px 6% 130px}.welcome h1{font-size:clamp(80px,9vw,138px)}.welcome p{font-size:22px}
+.wide{display:block}
+section{padding:120px 6%}
+h2{font-size:clamp(56px,6vw,92px)}h3{font-size:40px}
+.two{grid-template-columns:repeat(2,minmax(0,1fr));gap:72px}
+.mid2{align-items:center}
+.price{font-size:56px}.cover{height:460px}.books{margin-top:64px}
+.both{flex-direction:row;align-items:center;justify-content:space-between;padding:52px 60px;margin-top:64px}.both .btn{flex:none}
+.lead{font-size:24px}.box{padding:48px}
+.pods{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:64px}
+blockquote{font-size:clamp(44px,4.6vw,68px)}.logos{gap:28px}.logos img{height:120px}
+.club h2{font-size:46px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+<div class="bar"><a class="brand" href="/">Marie Monroe</a>
+<nav class="links" aria-label="Sections"><a href="#books">Books</a><a href="#truth-club">Truth Club</a><a href="#course">Course</a><a href="#press">Press</a><a href="#clubhouse">Clubhouse</a><a href="/about/">About</a><a href="/media/">Media kit</a></nav>
+<button class="menu" type="button" id="navopen" aria-label="Open menu" aria-haspopup="dialog"><svg width="24" height="12" viewBox="0 0 24 12" fill="none" stroke="#E5B94E" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M1 1h22M1 11h22"/></svg></button></div>
+<div class="welcome"><h1><span>Welcome</span><span>to my world</span></h1><p>My books, my private community, my course and my interviews are all here.</p></div>
+</header>
+<main>
+<section id="books"><div class="wrap">
+<h2>The books</h2>
+<div class="two books">
+<article class="stack"><div class="cover"><img src="/cover.png" alt="The Invisible War on Your Body book cover" width="1000" height="1000" loading="lazy"></div>
+<h3>The Invisible War on Your Body</h3>
+<p class="grow">You’re tired, foggy and on edge, and nobody has told you why. This book exposes what’s hiding in your food, your home and your environment, and the simple swaps that take your health back. Instant download.</p>
+<p class="price">£17</p><a class="btn" href="https://shop.quantummarie.com/invisible-war">Get the book · £17</a></article>
+<article class="stack"><div class="cover"><img src="/healing-and-awakening/cover.jpg" alt="Healing and Awakening book cover" width="780" height="1174" loading="lazy"></div>
+<h3>Healing and Awakening</h3>
+<p class="grow">What you never dealt with doesn’t go away. It lives in your body and your brain. The science and spirituality of real healing, from self worth to the inner child, so you can finally let it go. Instant download.</p>
+<p class="price">£11</p><a class="btn" href="/healing-and-awakening/">Get the book · £11</a></article>
+</div>
+<div class="both"><div><h3>Both books together, £24</h3><p>Best value, save £4. Find out what’s been making you sick, then undo the damage it left behind. Both books, instant download.</p></div>
+<a class="btn" href="https://shop.quantummarie.com/65bc2bb3-cbe1600a-0b0c2c78">Get both books · £24</a></div>
+</div></section>
+<section id="truth-club" class="royal"><div class="wrap two mid2">
+<div class="stack"><h2>The Truth Club</h2>
+<p>What the news won’t cover, researched daily with the sources so you can check it yourself. No algorithm deciding what you see.</p>
+<p class="price">£7 a month</p><a class="btn" href="/truth-club/">Join The Truth Club</a><p class="small">Cancel anytime</p></div>
+<ul class="ticks"><li><svg width="18" height="18" viewBox="0 0 18 18" fill="#E5B94E" aria-hidden="true"><path d="M9 0l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></svg><span>Daily research drops, with the sources</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="#E5B94E" aria-hidden="true"><path d="M9 0l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></svg><span>Videos, livestreams and guided meditations</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="#E5B94E" aria-hidden="true"><path d="M9 0l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></svg><span>Ask Marie: your questions answered</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="#E5B94E" aria-hidden="true"><path d="M9 0l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></svg><span>A private community of people who question everything</span></li></ul>
+</div></section>
+<section id="course"><div class="wrap two">
+<div class="stack"><h2>Saved by the Brain</h2><p class="lead">Your brain is running old code. This is how you rewrite it.</p>
+<p>Can’t switch off, the same habits on repeat. In 2010 I went from a normal person to someone having panic attacks, with no one to explain why. What began as a self love course grew into a 21 day blueprint for taking back control of your own mind.</p></div>
+<div class="stack box"><ul class="ticks"><li><svg width="18" height="18" viewBox="0 0 18 18" fill="#E5B94E" aria-hidden="true"><path d="M9 0l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></svg><span>21 video modules over 21 days</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="#E5B94E" aria-hidden="true"><path d="M9 0l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></svg><span>Guided meditations and practical exercises</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="#E5B94E" aria-hidden="true"><path d="M9 0l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></svg><span>A private community on the same journey</span></li><li><svg width="18" height="18" viewBox="0 0 18 18" fill="#E5B94E" aria-hidden="true"><path d="M9 0l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></svg><span>Lifetime access, including every update</span></li></ul>
+<div><p class="price">£97 <s>£500</s></p><p class="small">£500 value, one payment</p></div>
+<a class="btn" href="/saved-by-the-brain/">Explore Saved by the Brain</a></div>
+</div></section>
+<section id="press" class="night"><div class="wrap">
+<h2>As featured on</h2>
+<div class="pods">
+<article><img src="/press/the-dozen.jpg" alt="Marie Monroe with Liam Tuffs on The Dozen" loading="lazy"><h3>The Dozen with Liam Tuffs</h3><p>2026</p><a href="https://youtu.be/m0CGH4WUI20">Watch the full episode</a><a href="https://www.facebook.com/watch/?v=1245188087816703">Trailer</a></article>
+<article><img src="/press/dean-taylor.jpg" alt="Marie Monroe on Dean Taylor’s podcast" loading="lazy"><h3>Dean Taylor</h3><p>2026</p><a href="https://youtu.be/ubFWaWVQRUc">Watch the episode</a></article>
+<article><img src="/press/people-like-us.jpg" alt="Marie Monroe on People Like Us" loading="lazy"><h3>People Like Us</h3><p>2025, four episodes</p><a href="https://youtu.be/oQ06C2nelu4">Ep 120</a><a href="https://youtu.be/0hHGeabQDVw">Ep 104</a><a href="https://youtu.be/P_YwkNgs-d8">Ep 87</a><a href="https://youtu.be/2zlscdL52zQ">Ep 75</a></article>
+</div>
+<div class="mid"><blockquote>“Brilliant and very, very entertaining.”</blockquote>
+<p><a href="https://www.facebook.com/share/v/1CVrkiYeKm/">Dan Wootton</a>, reacting to one of my videos</p>
+<p>My commentary clips have also been shared and discussed by Tommy Robinson and Alex Jones.</p></div>
+<div class="mid"><h3>Proudly sponsored by</h3><div class="logos"><img src="/logos/dad-loves-food.png" alt="Dad Loves Food" loading="lazy"></div>
+<h3>Proud ambassador for</h3><div class="logos"><img src="/logos/neu-plus.png" alt="NEU+ Drinks" loading="lazy"><img src="/logos/pyour.png" alt="Pyour" loading="lazy"><img src="/logos/known-nutrition.png" alt="Known Nutrition" loading="lazy"><img src="/logos/nutriburst.png" alt="Nutriburst" loading="lazy"><img src="/logos/the-sht.png" alt="THE SHT" loading="lazy"></div></div>
+</div></section>
+<section id="clubhouse" class="royal club"><div class="wrap two">
+<article class="stack"><h2>Marie Monroe’s Clubhouse</h2><p class="grow">My alcohol free wellness and entertainment clubhouse at Winpenny House. Face to face readings, Fame &amp; Fortune, events, membership and venue bookings all live on the Clubhouse website.</p><a class="btn" href="https://www.mariemonroesclubhouse.com">Visit the Clubhouse</a></article>
+<article class="stack"><h2>Press, speaking and brand partnerships</h2><p class="grow">Interviews, podcast guest spots, speaking and sponsored content. My media kit has my audience, reach and the brands I already work with.</p><a class="btn" href="/media/">View my media kit</a></article>
+</div></section>
+</main>
+<footer><a class="brand" href="/">Marie Monroe</a><p>Author. Researcher. Endlessly curious.</p><a href="/about/">About Marie</a></footer>
+<dialog class="nav" id="nav" aria-label="Menu">
+<button class="menu" type="button" id="navclose" aria-label="Close menu" autofocus><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="#E5B94E" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M2 2l16 16M18 2L2 18"/></svg></button>
+<nav aria-label="Main">
+<a href="/world/#books">Books</a>
+<a href="/world/#truth-club">Truth Club</a>
+<a href="/world/#course">Course</a>
+<a href="/world/#press">Press</a>
+<a href="https://www.mariemonroesclubhouse.com">Clubhouse</a>
+<a href="/about/">About</a>
+<a href="/media/">Media kit</a>
+</nav>
+</dialog>
+<script>
+(function(){var d=document.getElementById('nav');
+document.getElementById('navopen').addEventListener('click',function(){d.showModal()});
+document.getElementById('navclose').addEventListener('click',function(){d.close()});
+d.addEventListener('click',function(e){if(e.target.closest('a'))d.close()});})();
+</script>
+</body>
+</html>
