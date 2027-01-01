@@ -11,11 +11,15 @@ var P=F+"html{--THEME-background:#FBF6EC!important;--THEME-sidebar-background:#f
 +A+" .SIO-course__button--primary:not(.SIO-course__button--manage-themes) *{color:#2A1248!important}"
 +A+" .SIO-course__button--secondary{border-radius:999px!important}"
 +A+" .SIO-course-modules-list__module-container--completed>div:first-child svg:first-of-type{color:#C9982B}";
-var L=F+"#app *:not(i):not(svg){font-family:Montserrat,sans-serif!important}#app .mmh,#app .mmh *{font-family:Limelight,serif!important;font-weight:400!important;color:#2A1248!important;font-size:34px!important;line-height:1.2!important}@media(max-width:600px){#app .mmh,#app .mmh *{font-size:28px!important}}";
+var L=F+"#app *:not(i):not(svg){font-family:Montserrat,sans-serif!important}#app .mmh,#app .mmh *{font-family:Limelight,serif!important;font-weight:400!important;color:#2A1248!important;font-size:34px!important;line-height:1.2!important}#app .mmt,#app .mmt *{font-family:Limelight,serif!important;font-weight:400!important;color:#2A1248!important;line-height:1.2!important}#app .mml,#app .mml *{color:#4A2380!important}@media(max-width:600px){#app .mmt,#app .mmt *{font-size:31px!important}#app .mmh,#app .mmh *{font-size:28px!important}}";
 function add(d,c){if(!d.getElementById('mm-look')){var s=d.createElement('style');s.id='mm-look';s.textContent=c;(d.head||d.documentElement).appendChild(s)}}
 function run(){add(document,P);
  [].forEach.call(document.querySelectorAll('iframe'),function(f){var d;try{d=f.contentDocument}catch(e){}
   if(!d||!d.querySelector('#app'))return;add(d,L);
-  [].forEach.call(d.querySelectorAll('#app *'),function(e){var t=e.textContent.trim();if(t.length<90&&/^(Lecture|Lesson|Day) \d+\s*:/.test(t)&&!e.closest('.mmh'))e.classList.add('mmh')})})}
+  [].forEach.call(d.querySelectorAll('#app *'),function(e){var t=e.textContent.trim();if(!t||t.length>140||e.closest('.mmh,.mmt,.mml'))return;
+   if(t.length<90&&/^(Lecture|Lesson|Day) \d+\s*:/.test(t)){e.classList.add('mmh');return}
+   if(/^(Lecture|Lesson|Day) \d+$/.test(t)){e.classList.add('mml');return}
+   if(/^(H[1-6]|P|DIV)$/.test(e.tagName)&&!e.querySelector('div,p,h1,h2,h3,h4,h5,h6,iframe,img,button,a')){var m=parseFloat(d.defaultView.getComputedStyle(e).fontSize);[].forEach.call(e.querySelectorAll('*'),function(k){m=Math.max(m,parseFloat(d.defaultView.getComputedStyle(k).fontSize))});if(m>=28)e.classList.add('mmt')}});
+  [].forEach.call(d.querySelectorAll('#app img'),function(i){if(i.complete&&!i.naturalWidth&&i.getAttribute('src'))i.style.display='none'})})}
 run();setInterval(run,800);
 })();
