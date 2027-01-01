@@ -11,3 +11,8 @@ h1,h2,h3,.told,.brand{padding-bottom:.14em;margin-bottom:-.14em}
 :is(.both,.gold,.paper) .btn:not(.line){background:var(--pg),var(--pi);-webkit-background-clip:text,padding-box;background-clip:text,padding-box;color:transparent}:is(.both,.gold,.paper) .btn:not(.line):hover{background:var(--pg),var(--pr);-webkit-background-clip:text,padding-box;background-clip:text,padding-box;color:transparent}
 .fill{background:var(--pg)}
 @media(forced-colors:active){h1,h2,h3,p,.price,.brand,.btn,.told,.stats *{background:none!important;color:CanvasText!important}}
+
+/* Menu: two book names need the room */
+dialog.nav a{text-align:center;white-space:nowrap;font-size:min(6.8vw,46px)!important}
+.links a{white-space:nowrap}.bar .brand{white-space:nowrap}
+@media(min-width:900px) and (max-width:1179px){.links{display:none!important}.bar .menu{display:flex!important}}
